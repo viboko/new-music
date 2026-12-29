@@ -1,7 +1,7 @@
 name: Deploy site
 
-# Publishes site/ to https://new-music.viboko.dev whenever it or the albums change on main, including when the weekly
-# run merges its PR. The data/ folder comes along because site/data is a symlink, which the upload follows.
+# Publishes site/ to https://new-music.viboko.dev whenever it or the albums change on main, including when a
+# weekly PR is merged. The data/ folder comes along because site/data is a symlink, which the upload follows.
 on:
   push:
     branches: [main]

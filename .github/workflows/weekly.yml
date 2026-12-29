@@ -1,7 +1,8 @@
 name: Weekly albums
 
 # Every Saturday morning, or on demand from the Actions tab: finds new albums, has Claude pick some and write about
-# them (what `just gather` runs), then opens a PR with them as the bot app and merges it. See docs/SPEC.md.
+# them (what `just gather` runs), then opens a PR with them as the bot app. Merging it publishes them. See
+# docs/SPEC.md.
 on:
   schedule:
     - cron: "17 7 * * 6"
@@ -55,7 +56,7 @@ jobs:
           permission-contents: write
           permission-pull-requests: write
 
-      - name: Open a PR and merge it
+      - name: Open a PR
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
@@ -79,4 +80,3 @@ jobs:
           { cat data/cache/summary.md; printf '\nGathered by [this run](%s).\n' "$RUN_URL"; } > body.md
           cat body.md >> "$GITHUB_STEP_SUMMARY"
           gh pr create --repo "$REPO" --base main --head "$branch" --title "$title" --body-file body.md
-          gh pr merge "$branch" --repo "$REPO" --squash --delete-branch
