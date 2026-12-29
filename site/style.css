@@ -138,6 +138,10 @@ dialog::backdrop { background: rgb(0 0 0 / .55); }
 .detail .artist { color: var(--mute); margin-top: 4px; }
 .detail .meta { font-size: 13px; color: var(--mute); margin-top: 6px; }
 .detail .note { white-space: pre-line; }
+.detail h2:focus { outline: none; }
+.detail h3 { margin: 0 0 4px; font-size: 14px; }
+.detail ul { margin: 0; padding-left: 18px; }
+.detail .read-more a { color: inherit; }
 .detail .credit { font-size: 13px; color: var(--mute); }
 .detail .credit a { color: inherit; }
 .actions { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -149,6 +153,7 @@ dialog::backdrop { background: rgb(0 0 0 / .55); }
   min-height: 44px;
 }
 .spotify { background: #1db954; color: #000; font-weight: 600; text-decoration: none; }
+.web-player { color: var(--ink); padding-inline: 6px; font-size: 14px; }
 .close { background: none; border: 1px solid var(--mute); }
 
 /* Map */

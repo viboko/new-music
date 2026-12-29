@@ -1,0 +1,663 @@
+{
+  "week": "2026-W53",
+  "window": {
+    "from": "2026-12-22",
+    "to": "2026-12-29"
+  },
+  "generated_at": "2026-12-29T13:20:47Z",
+  "albums": [
+    {
+      "id": "apple:6831560084",
+      "mbid": null,
+      "artist": "Rema",
+      "title": "E-Mortal Boy",
+      "release_date": "2026-11-20",
+      "country": "NGA",
+      "place_genre": "Nigeria · afrobeats",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ng/album/e-mortal-boy/6831560084",
+      "spotify_url": "https://open.spotify.com/album/4r6kHpL8Ql8O6FvfvdjVwg",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273782a7a03d4e6ee8f27bf76fb",
+      "description": "Rema is the stage name of Divine Ikubor, a singer and rapper born in 2000 in Benin City, Edo State, Nigeria. He first broke through with \"Dumebi\" in 2019. Then \"Calm Down\", from his 2022 debut album Rave & Roses, became one of the biggest Afrobeats crossover hits, and a remix with Selena Gomez reached number 3 on the US Billboard Hot 100.\n\nE-Mortal Boy is a seven-track EP of about 22 minutes. It came out on 20 November 2026, between his 2024 album HEIS and a third album expected in 2027, and it was timed for Nigeria's festive \"Detty December\" season. Coverage describes it as a looser, experimental project. Its themes are digital permanence and legacy, and its visuals use glitchy 3D imagery. The lead track, \"Feel Alright\", is his first official collaboration with Wizkid. The other guests are BNYX, Theodora, Thisizlondon and Kah-Lo.\n\nExpect a lot of variety. Afrobeats here is a starting point rather than a rule. \"Velvet\" pairs rumba-style drums with slick guitar. \"TEA\" mixes dancehall, pop and techno. \"TANZANIA\" is said to take cues from Bollywood film scores, and \"SUGA\" is rougher and grunge-tinged. Reviewers also hear Kompa and Caribbean influences.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Rema on Wikipedia",
+          "url": "https://www.wikiwand.com/en/articles/Rema_(Nigerian_musician)"
+        },
+        {
+          "title": "BellaNaija on the E-Mortal Boy EP",
+          "url": "https://www.bellanaija.com/2026/11/rema-e-mortal-boy-emb-ep-wizkid/"
+        },
+        {
+          "title": "New Wave Magazine on E-Mortal Boy",
+          "url": "https://www.newwavemagazine.com/single-post/rema-enters-a-new-musical-dimension-with-e-mortal-boy"
+        }
+      ],
+      "sources": [
+        "https://music.apple.com/ng/album/e-mortal-boy/6831560084",
+        "https://www.bellanaija.com/2026/11/rema-e-mortal-boy-emb-ep-wizkid/",
+        "https://www.newwavemagazine.com/single-post/rema-enters-a-new-musical-dimension-with-e-mortal-boy",
+        "https://www.wikiwand.com/en/articles/Rema_(Nigerian_musician)"
+      ]
+    },
+    {
+      "id": "apple:6837352388",
+      "mbid": null,
+      "artist": "Kabza De Small",
+      "title": "Tutu (Deluxe Version)",
+      "release_date": "2026-11-27",
+      "country": "ZAF",
+      "place_genre": "South Africa · amapiano",
+      "source": "apple",
+      "source_url": "https://music.apple.com/za/album/tutu-deluxe-version/6837352388",
+      "spotify_url": "https://open.spotify.com/album/647lwGDHhDUZpq9yrTmsnw",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730e183995df972173ea094ec5",
+      "description": "Kabza De Small, born Kabelo Motha in eMalahleni in 1992 and based in Pretoria, is one of the central figures of amapiano, the South African house style that grew out of the townships and took over dance floors across Africa and beyond. He runs his own label, Piano Hub, and is often called the \"King of Amapiano\". He also records with DJ Maphorisa as the Scorpion Kings.\n\nTutu is a personal record, dedicated to his late grandmother. He announced it in March 2026 with the single \"Impilo\", which means \"life\" in Zulu, made with the pianist and producer Mkeyz. In his announcement he addressed her directly as a \"phenomenal woman\". I couldn't find out what the word \"Tutu\" itself means. This deluxe edition stretches the original 13 tracks to 23 and a little over two and a half hours. The guests include Nobuhle, Msaki, Kelvin Momo, Dlala Thukzin and Zawadi Yamungu.\n\nAmapiano is built on slow-rolling house beats, deep bass lines and jazzy piano figures, usually topped with soulful vocals sung in Zulu and other local languages. Apple Music's notes place this album mainly in that mould, with touches of Afro-tech, hip-hop and soul.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Kabza De Small on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kabza_De_Small"
+        },
+        {
+          "title": "Gagasi World on the announcement of Tutu and the single Impilo",
+          "url": "https://gagasiworld.co.za/kabza-de-small-dedicates-new-project-tutu-to-late-grandmother-releases-lead-single-impilo/"
+        }
+      ],
+      "sources": [
+        "https://music.apple.com/za/album/tutu-deluxe-version/6837352388",
+        "https://gagasiworld.co.za/kabza-de-small-dedicates-new-project-tutu-to-late-grandmother-releases-lead-single-impilo/",
+        "https://en.wikipedia.org/wiki/Kabza_De_Small"
+      ]
+    },
+    {
+      "id": "apple:6822409881",
+      "mbid": null,
+      "artist": "Bien",
+      "title": "Alusa Continua",
+      "release_date": "2026-11-20",
+      "country": "KEN",
+      "place_genre": "Kenya · Afro-pop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ke/album/alusa-continua/6822409881",
+      "spotify_url": "https://open.spotify.com/album/4dgvWmd6oGnshBBMiuPp5K",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739ac81cc644b3bd1c7cca6284",
+      "description": "Bien, full name Bien-Aimé Baraza, is a singer and songwriter from Nairobi. For years he was one of the voices of Sauti Sol, the Kenyan Afropop band that played its farewell show together in December 2023. He had already gone solo by then. His 2023 debut, Alusa Why Are You Topless?, helped make him Kenya's most-streamed artist on Spotify in 2024. He has since signed to Quality Control Music in Atlanta and is the label's first African artist.\n\nAlusa Continua is his second album: 17 tracks, about 50 minutes, released in November 2026. The title plays on his middle name, Alusa, and \"A luta continua\", the Portuguese revolutionary slogan meaning \"the struggle continues\". Bien describes it as a continuation of his work taking Kenyan and East African music to the world. Reports say it deals with resilience, identity and gratitude.\n\nThe sound mixes Afrobeats and amapiano with older East and Central African styles: benga, a guitar-driven Kenyan pop, and Congolese rumba. It also uses traditional acoustic instruments he collected while travelling through Kenyan communities. The guests include 2 Chainz, Nigeria's Oxlade, Tanzania's Alikiba, and Kenyans Joshua Baraka, Femi One and Coster Ojwang. \"XOXO\" is a stripped-back soul ballad, and the closer, \"Ah\", is a plea for pan-African unity.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Bien-Aimé Baraza on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bien-Aimé_Baraza"
+        },
+        {
+          "title": "Bien drops star-studded sophomore album, in Citizen Digital",
+          "url": "https://citizen.digital/article/bien-drops-star-studded-sophomore-album-n394244"
+        },
+        {
+          "title": "Interview in OkayAfrica on life after Sauti Sol",
+          "url": "https://www.okayafrica.com/for-kenyas-bien-music-after-sauti-sol-is-about-starting-again/229616"
+        }
+      ],
+      "sources": [
+        "https://music.apple.com/ke/album/alusa-continua/6822409881",
+        "https://en.wikipedia.org/wiki/Bien-Aimé_Baraza",
+        "https://citizen.digital/article/bien-drops-star-studded-sophomore-album-n394244"
+      ]
+    },
+    {
+      "id": "apple:6840069465",
+      "mbid": null,
+      "artist": "Wally B. Seck",
+      "title": "It's Only Love",
+      "release_date": "2026-12-04",
+      "country": "SEN",
+      "place_genre": "Senegal · mbalax",
+      "source": "apple",
+      "source_url": "https://music.apple.com/sn/album/its-only-love/6840069465",
+      "spotify_url": "https://open.spotify.com/album/7kelgfs2fuIWrhM8RrK3nW",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733eabb216f34c3f282092a74c",
+      "description": "Wally Seck is a Dakar-born singer, born in 1985, and one of the best-known voices in Senegalese popular music. He is the son of Thione Seck, the mbalax star who died in 2021. Wally came from a griot family, the hereditary praise-singers of West Africa, and made his own way as a young man. Early on, some of his father's fans were unwelcoming. Later, crowds were asking for him by name. Afropop Worldwide describes a warm, charismatic frontman whose calm, soaring voice floats above a fierce band.\n\nMbalax is Senegal's dance music. It is built on driving, interlocking percussion, with the sabar drums at its heart, and it is usually sung in Wolof. Youssou N'Dour is its most famous name abroad.\n\nIt's Only Love has eight songs and runs for about 28 minutes. Apple Music lists it as Afro-pop and shows no guest artists. Wally announced it in Dakar as a \"one-shot\" project, a first for Senegalese music in his words, with a video for each of the eight songs. He didn't explain the idea in the coverage I found. Track pages show Wolof love songs, including \"Tanef\", and a tribute to a community patron, \"MRD\". Co-writers include El Maestro Le Kangham. I found no reviews, so I can't say how it sounds. The announcement gave a release date in August, while Apple Music lists 4 December 2026.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Afropop Worldwide on Wally Seck live in New York",
+          "url": "https://afropop.org/articles/wally-seck-delivers-mbalax-bliss-in-new-york-city"
+        },
+        {
+          "title": "Album announcement on Senego (French)",
+          "url": "https://senego.com/wally-seck-annonce-son-album-its-only-love-concept-one-shot-inedit-au-senegal_1990130.html"
+        },
+        {
+          "title": "Mbalax on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mbalax"
+        }
+      ],
+      "sources": [
+        "https://music.apple.com/sn/album/its-only-love/6840069465",
+        "https://senego.com/wally-seck-annonce-son-album-its-only-love-concept-one-shot-inedit-au-senegal_1990130.html",
+        "https://afropop.org/articles/wally-seck-delivers-mbalax-bliss-in-new-york-city",
+        "https://lyricsraag.com/tanef-it-s-only-love-translation/",
+        "https://lyricsraag.com/mrd-it-s-only-love-translation/"
+      ]
+    },
+    {
+      "id": "mb:33d251a6-8c67-4a68-8341-b5a2fa088228",
+      "mbid": "33d251a6-8c67-4a68-8341-b5a2fa088228",
+      "artist": "Sarah Lancman",
+      "title": "Paris-NYC",
+      "release_date": "2026-12-25",
+      "country": "FRA",
+      "place_genre": "France · jazz vocal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/4mHPrPglpDKdfHA2TroVa6",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273af3379dc8fa961f52be1ab45",
+      "description": "Sarah Lancman is a Parisian pianist, singer, composer and writer. She was born in Châtelet-les-Halles. As a child she developed nodules on her vocal cords, and she turned to the piano and to writing. Learning \"Les feuilles mortes\", the Prévert and Kosma song, opened up music for her, and she later fell for the work of Michel Legrand. A friend from childhood introduced her to jazz. Her earlier albums include Dark, Inspiring Love, À Contretemps, Parisienne and Le Pouvoir des mots, and she co-founded the Jazz Eleven label with the pianist Giovanni Mirabassi.\n\nParis-NYC is billed as her sixth album. Listings say she planned to record it in New York, and the concert built around it is advertised as an immersive trip through the city's streets. I couldn't find a label, track list or her own account of it, so the details here are thin. The Paris shows list the Swiss-born harmonica player Grégoire Maret, double bassist Thomas Bramerie and drummer Donald Kontomanou alongside her. I can't confirm that they play on the record.\n\nHer music is usually described as sensual, gentle and melodic, in a classic jazz style with a French song sensibility.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Interview with Sarah Lancman on Fnac's L'Éclaireur (French)",
+          "url": "https://leclaireur.fnac.com/article/cp59703-rencontre-avec-sarah-lancman-jai-voulu-honorer-les-mots-qui-font-du-bien-au-coeur-et-a-lame/"
+        },
+        {
+          "title": "Paris–NYC concert listing (French)",
+          "url": "https://75.agendaculturel.fr/concert/sarah-lancman-paris-nyc.html"
+        },
+        {
+          "title": "Sarah Lancman on All About Jazz",
+          "url": "https://www.allaboutjazz.com/musicians/musician.php?id=100077"
+        }
+      ],
+      "sources": [
+        "https://leclaireur.fnac.com/article/cp59703-rencontre-avec-sarah-lancman-jai-voulu-honorer-les-mots-qui-font-du-bien-au-coeur-et-a-lame/",
+        "https://www.fnacspectacles.com/artist/sarah-lancman/",
+        "https://75.agendaculturel.fr/concert/sarah-lancman-paris-nyc.html",
+        "https://couleursjazz.fr/?p=29326"
+      ]
+    },
+    {
+      "id": "mb:93520dca-a91e-46a7-a7e9-1b31cfa8b0ca",
+      "mbid": "93520dca-a91e-46a7-a7e9-1b31cfa8b0ca",
+      "artist": "Manntra",
+      "title": "Wild Hunt",
+      "release_date": "2026-12-25",
+      "country": "HRV",
+      "place_genre": "Croatia · folk metal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/5JtIfwfSFOGV7trFPThZrW",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c2a144844683a3e0d8552c66",
+      "description": "Manntra come from Umag, on the Istrian coast of Croatia. Marko Matijević Sekul and Zoltan Lečei formed the band in 2011 after their industrial metal group Omega Lithium broke up. They sang in Croatian on their first three EPs, then moved to English, with some German. They have reached a wide audience in Germany, played the Wackinger stage at Wacken and entered Croatia's Eurovision selection in 2019.\n\nWild Hunt is their latest album, out on Napalm Records on Christmas Day 2026. It has eleven tracks. The title song draws on mythological imagery, and Fabienne Erni of Eluveitie sings on it. German medieval rockers In Extremo guest on \"Name The Liar\", which includes German lyrics. Ambre Vourvahis of Xandria sings on \"Zara\". \"Valovi\" is sung in Croatian with the vocal group MetaKlapa. \"Iron Storm\" looks at the barbarian invasions of Rome and the nations that followed. I found no reviews yet. The physical edition adds a bonus disc recorded live at Wacken.\n\nThe sound mixes heavy guitars, drums and keyboards with industrial and electronic touches, and with traditional Balkan instruments such as the sopele, tamburica and diple. The band say they wanted sharper contrast between fast, driving sections and calmer, melodic ones. \"Iron Storm\" is fast, with melodies taken from folk tradition. \"Banshee\" and \"Blade In Darkness\" are the darker songs.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Manntra on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Manntra"
+        },
+        {
+          "title": "Preview of Wild Hunt and 'Iron Storm' on Karlobag.eu",
+          "url": "https://karlobag.eu/en/music/manntra-unveils-iron-storm-ahead-of-wild-hunt-with-guest-artists-folk-metal-infl-th4lm/"
+        },
+        {
+          "title": "Manntra on Bandcamp",
+          "url": "https://manntra.bandcamp.com/music"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Manntra",
+        "https://karlobag.eu/en/music/manntra-unveils-iron-storm-ahead-of-wild-hunt-with-guest-artists-folk-metal-infl-th4lm/",
+        "https://www.impericon.com/products/manntra-wild-hunt-digipak-2-cd"
+      ]
+    },
+    {
+      "id": "mb:233b1d25-4fd6-4763-a462-ad30169fcfea",
+      "mbid": "233b1d25-4fd6-4763-a462-ad30169fcfea",
+      "artist": "Kaan Kansu Toprak",
+      "title": "Aşk-ı Serâp",
+      "release_date": "2026-12-28",
+      "country": "TUR",
+      "place_genre": "Turkey · âşık folk",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/1L6r00SgKd0vQRy4wQQBUn",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27392270424fd178d25f51fb0ee",
+      "description": "Kaan Kansu Toprak was born in Bursa in 1983 and writes and performs as Aşkuzâr Serâbî. He describes himself as an âşık, one of the wandering poet-singers of Turkish tradition who sing their own verses to the bağlama, a long-necked lute. He is also a composer and a scientist by training. His catalogue record carries the tagline \"a lover of Truth, aspiring to nothingness.\"\n\nI could find nothing written about Aşk-ı Serâp itself, so its songs, guests and sound are unknown to me. The title pairs \"aşk\" (love) with \"serâp\", which I take to mean mirage, though no source confirms this. His pen name comes from the same root. Earlier work gives some clues. His single \"Sen Sen Diyerek\", with words and music by him, came out in 2025 and was archived with its lyrics as a primary source for researchers. In 2026 he also put out two e-books of poems, written in the classic metres of Turkish folk verse and concerned with love and spiritual longing.\n\nThe âşık tradition goes back centuries in Anatolia. Singers there improvise and compose poetry about love, devotion and the divine. Toprak places himself in that line and says he approaches it in a contemporary, original way.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Kaan Kansu Toprak on BookBrainz",
+          "url": "https://bookbrainz.org/author/6c962a4a-c637-42ca-82fc-3d39efc056e9"
+        },
+        {
+          "title": "\"Sen Sen Diyerek\" archive record on Zenodo",
+          "url": "https://zenodo.org/records/19821681"
+        }
+      ],
+      "sources": [
+        "https://bookbrainz.org/author/6c962a4a-c637-42ca-82fc-3d39efc056e9",
+        "https://zenodo.org/records/19821681",
+        "https://bookbrainz.org/work/2ad37e1e-13b9-441a-820d-3ef5556ce120"
+      ]
+    },
+    {
+      "id": "mb:532a7878-e509-46d0-83ab-8da104aa30af",
+      "mbid": "532a7878-e509-46d0-83ab-8da104aa30af",
+      "artist": "Salta la Banca",
+      "title": "Los daños no llegan solos",
+      "release_date": "2026-12-24",
+      "country": "ARG",
+      "place_genre": "Argentina · rock barrial",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/3C3WWFuMWwrGRfrPLcGOCc",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739b5367c65375b27ad80d3b3a",
+      "description": "Salta la Banca is an independent Argentine band formed in 2007 around singer Santiago \"Santi\" Aysine and guitarist Alberto Grammatico. They come from the rock barrial, or neighbourhood rock, scene of Buenos Aires: guitar-driven, plain-spoken songs about everyday life and state repression. Their 2012 album Copla was dedicated to Luciano Arruga, a young man who disappeared after police harassment. They have always released their own records and, by their own account, turned down labels. Their line-up has included accordion, keyboards, saxophone and harmonica alongside the usual rock instruments, and by 2016 they were filling Buenos Aires theatres such as the Gran Rex.\n\nLos daños no llegan solos means \"damage doesn't arrive alone\", close to the English \"troubles never come singly\". It is the title track of what the band's promoters describe as a new creative stage. I found little detail about the record itself: no track list, guests or reviews, and one listing even gives 2027 as the release year, so the date is uncertain. The title song has already been played live, at Espacio Medusa in La Plata.\n\nI couldn't find a description of the new sound, so the best guide is their earlier work, which mixes rock with folk-tinged colours from accordion and harmonica. Aysine has said he listens to everything from tango to pop and cares more about the music than the genre label.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Interview with Santi Aysine in La Gaceta, 2016 (Spanish)",
+          "url": "https://www.lagaceta.com.ar/nota/684781/espectaculos/a-salta-banca-cualquier-genero-le-viene-bien.html"
+        },
+        {
+          "title": "Salta la Banca listing at AllAccess, on the new album (Spanish)",
+          "url": "https://www.allaccess.com.ar/event/salta-la-banca"
+        },
+        {
+          "title": "Salta la Banca live setlists on setlist.fm",
+          "url": "https://www.setlist.fm/setlists/salta-la-banca-3da69f3.html"
+        }
+      ],
+      "sources": [
+        "https://www.allaccess.com.ar/event/salta-la-banca",
+        "https://www.lagaceta.com.ar/nota/684781/espectaculos/a-salta-banca-cualquier-genero-le-viene-bien.html",
+        "https://www.setlist.fm/setlists/salta-la-banca-3da69f3.html"
+      ]
+    },
+    {
+      "id": "mb:3dea9691-b3fe-4e9a-9210-d5a09df148c2",
+      "mbid": "3dea9691-b3fe-4e9a-9210-d5a09df148c2",
+      "artist": "עומר אדם",
+      "title": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+      "release_date": "2026-12-27",
+      "country": "ISR",
+      "place_genre": "Israel · mizrahi pop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/4I4XCFOeaLLGOdP5TmTdJW",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bc9d2d2cd4d773819442b94e",
+      "description": "Omer Adam is one of Israel's biggest pop stars. Born in North Carolina in 1993 to Israeli parents, he moved to Israel as a toddler and grew up on a moshav. He first appeared on the talent show Kokhav Nolad as a teenager. His music mixes Mizrahi pop, with its Middle Eastern melodic ornament and Hebrew-language emotion, and Western pop production. His song \"Two Crazy People\" was among the country's best sellers of 2017 and 2018, and in 2025 he sold out Madison Square Garden.\n\nThe title translates roughly as \"Any resemblance between what is described in this album and reality is purely coincidental\". It echoes the disclaimer at the start of a film. Israeli press reads it as a wink at his break-up with the model Yael Shalbia, whom he was with from 2022 to late 2024. He has denied that earlier songs were about her, and I found no explanation of the title from him.\n\nThis is his 11th studio album, released at the end of December 2026, his second of the year. It has 13 songs and runs for about 38 minutes. The only guest is the singer Oshar Cohen, on \"HaChibuk HaAcharon\" (\"The Last Hug\"), the longest track. Reviews I could see only in summary were mixed. One called it decent but unexciting, and another said the songs sound much alike. I couldn't open the full reviews, so I can't say more about the instruments or tempos.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Omer Adam on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omer_Adam"
+        },
+        {
+          "title": "Israel Hayom on the new album (Hebrew)",
+          "url": "https://www.israelhayom.co.il/culture/music/article/22148008"
+        },
+        {
+          "title": "Maariv review (Hebrew)",
+          "url": "https://www.maariv.co.il/culture/music/Article-1012076"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Omer_Adam",
+        "https://www.israelhayom.co.il/culture/music/article/22148008",
+        "https://www.ice.co.il/culture/news/article/1142877",
+        "https://www.maariv.co.il/culture/music/Article-1012076"
+      ]
+    },
+    {
+      "id": "mb:56b09400-ba44-463a-9338-5b487c67c88a",
+      "mbid": "56b09400-ba44-463a-9338-5b487c67c88a",
+      "artist": "KOHTA YAMAMOTO",
+      "title": "ten.",
+      "release_date": "2026-12-23",
+      "country": "JPN",
+      "place_genre": "Japan · anime and soundtrack pop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/5sSo48uSxoCyDADFKaexuD",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739619a948503db2dfda0411e0",
+      "description": "Kohta Yamamoto is a Japanese composer who writes for anime, television drama and games. His credits include Attack on Titan, for which he co-scored The Final Season Part 2. That work won Best Composer at The Anime Awards in 2023. He has also scored Kingdom, 86 -Eighty-Six-, Kaina of the Great Snow Sea, Tougen Anki and the NHK drama Ōoku. He has worked alongside Hiroyuki Sawano, including on the 2025 film The Rose of Versailles.\n\nten. marks ten years of his work as a composer and songwriter. It was released by Pony Canyon, and it is a vocal album with a different guest on most of its twelve tracks. The singers include Mao Abe, the Norwegian metal vocalist PelleK, AAAMYYY, Maika Loubté, cumi and Shun Ikegai. Ikegai sings \"Ctrl C\", which opens the album and is the opening theme of a TV anime. Two tracks are instrumental. The album also reworks music from Attack on Titan: The Final Season. I found no explanation of the title, which is presumably a nod to the ten years.\n\nYamamoto is best known for the dramatic orchestral and electronic scores that anime fans associate with the genre. Here he writes songs for named voices, so it works as a showcase of his range. It runs for about 46 minutes. I couldn't find reviews or interviews describing the sound in detail.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "ten. on OTOTOY (Japanese, track list and credits)",
+          "url": "https://ototoy.jp/_/default/p/4296610"
+        },
+        {
+          "title": "KOHTA YAMAMOTO on OTOTOY (Japanese, artist profile)",
+          "url": "https://ototoy.jp/_/default/a/863591"
+        }
+      ],
+      "sources": [
+        "https://ototoy.jp/_/default/p/4296610",
+        "https://ototoy.jp/_/default/a/863591",
+        "https://letter.musicvoice.jp/archives/84459/"
+      ]
+    },
+    {
+      "id": "mb:eb9507c4-2e94-45d1-bb49-d3be3734db32",
+      "mbid": "eb9507c4-2e94-45d1-bb49-d3be3734db32",
+      "artist": "HIMEHINA",
+      "title": "ヒメヒナウタミタ参",
+      "release_date": "2026-12-23",
+      "country": "JPN",
+      "place_genre": "Japan · virtual idol pop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/5SCxapU0FGImmOSSXP714T",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273653a3868af4f046c43270fd4",
+      "description": "HIMEHINA are a Japanese virtual duo, Hime Tanaka and Hina Suzuki, who appear as animated characters rather than on-camera performers. Tanaka began in March 2018 and Suzuki joined that May. They are run by Studio LaRa, which grew out of a small creative collective and now sits within the Brave group. Their work is mostly singing and dancing, posted on YouTube alongside game and variety videos. \"Heart Pie Dancehall\" has passed 40 million views, and their fans are called JOJI.\n\nヒメヒナウタミタ参 (\"Himehina Utamita San\") is their third cover album, and the first in about three years. The previous one, ヒメヒナウタミタ弐, came out in November 2023. The title is a pun on \"uta\" (song) and \"mita\" (watched or tried), and the number 参 simply means three. It has ten songs, all taken from the world of virtual YouTubers, virtual singers and Vocaloid producers. They include Hoshimachi Suisei's \"Bibidebba\", Houshou Marine's pirate-themed \"Bishoujo Muzai\", DECO*27's \"Rabbit Hole\" and YOASOBI's \"UNDEAD\". I found no guest vocalists listed, and I couldn't find details of how it sounds.\n\nFor a newcomer, this is a tour of a particular corner of Japanese internet music. Vocaloid producers write songs for synthesised voices, and virtual performers then take those songs up as their own. HIMEHINA are paying tribute to that scene by singing their favourites.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "HIMEHINA announce their first cover album in about three years (KAI-YOU, Japanese)",
+          "url": "https://kai-you.net/article/96232"
+        },
+        {
+          "title": "Introducing HIMEHINA and Studio LaRa (Brave group)",
+          "url": "https://media.bravegroup.co.jp/en/?p=5594"
+        },
+        {
+          "title": "HIMEHINA on Pixiv Encyclopedia (Japanese)",
+          "url": "https://dic.pixiv.net/a/ヒメヒナ"
+        }
+      ],
+      "sources": [
+        "https://kai-you.net/article/96232",
+        "https://media.bravegroup.co.jp/en/?p=5594"
+      ]
+    },
+    {
+      "id": "mb:9ff9ef74-5ea6-45cb-bafc-04bac964e9cc",
+      "mbid": "9ff9ef74-5ea6-45cb-bafc-04bac964e9cc",
+      "artist": "0 Hertz",
+      "title": "48",
+      "release_date": "2026-12-26",
+      "country": "GBR",
+      "place_genre": "UK · drone",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/0gGcWilqphQ07kZtexcFnL",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731a0e1d6a6238404bcd16a818",
+      "description": "0 Hertz is a Leeds-based project with almost nothing written about it. Its Bandcamp page has no biography, only a placeholder, and no interviews or reviews turned up. It links to Sound Point Trois, another Leeds act, which suggests the two are connected, though neither page says how. Sound Point Trois's page lists live recordings made at Wharf Chambers and Scott Hall Farm in Leeds.\n\n\"48\" came out on 26 December 2026 as two long untitled pieces, \"48.1\" and \"48.2\". They run for just over 32 minutes and just under 28 minutes. The page gives no credits, no notes on how it was made and no explanation of the title, so I can't say what the number refers to or what instruments or sources were used.\n\nThe artist's own tags are ambient, drone, \"ambient noise wall\", meditation and sleep. That points to slow, sustained sound in which little changes quickly, made to be played at length. Drone is a long-standing form built on held tones, and \"deep listening\" is the habit of giving such music your full attention. The album is name-your-price on Bandcamp. Beyond that, it remains something of a mystery.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "48 by 0 Hertz on Bandcamp",
+          "url": "https://0hertz.bandcamp.com/album/48"
+        },
+        {
+          "title": "0 Hertz on Bandcamp",
+          "url": "https://0hertz.bandcamp.com/"
+        },
+        {
+          "title": "Sound Point Trois on Bandcamp",
+          "url": "https://soundpointtrois.bandcamp.com/"
+        }
+      ],
+      "sources": [
+        "https://0hertz.bandcamp.com/album/48",
+        "https://0hertz.bandcamp.com/",
+        "https://soundpointtrois.bandcamp.com/"
+      ]
+    },
+    {
+      "id": "mb:f9629f40-62c1-44b8-8565-b68e0cdb1055",
+      "mbid": "f9629f40-62c1-44b8-8565-b68e0cdb1055",
+      "artist": "Naranjos",
+      "title": "Refugio",
+      "release_date": "2026-12-25",
+      "country": "ARG",
+      "place_genre": "Argentina · indie rock",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/4Ou3dNpDwrLWkKi73XxkTD",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735a1b11e7f33429a8ebef40ae",
+      "description": "Naranjos are a rock band from the western suburbs of Greater Buenos Aires, with about 25 years behind them. The lineup named in recent press is Damián \"Árabe\" Ramil on vocals, Ignacio Rodríguez Varela and Matías Petersen on guitars, Bruno Badaracco on bass, and Fernando Echevarría on drums and backing vocals.\n\nI couldn't find anything written about Refugio itself, so its themes, guests and the story behind the title remain a mystery. The band's previous record, En Tempestad, was their seventh studio album, produced by the Latin Grammy winner Germán Wiedemer.\n\nArgentine listings place Naranjos between indie rock and pop. The songs are melodic and introspective, with guitars alongside synthesisers. In a 2020 interview with Página/12 the band called itself \"existentialist\". Take that as a guide to their outlook rather than to this particular album.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Naranjos presents En Tempestad (Spanish)",
+          "url": "https://www.allaccess.com.ar/event/naranjos-presenta-su-nuevo-disco-en-tempestad"
+        },
+        {
+          "title": "Interview in Página/12 (Spanish)",
+          "url": "https://www.pagina12.com.ar/273720-naranjos-somos-una-banda-existencialista/"
+        },
+        {
+          "title": "Naranjos live listing on Indie Hoy (Spanish)",
+          "url": "https://indiehoy.com/agenda/naranjos-en-strummer/"
+        }
+      ],
+      "sources": [
+        "https://www.allaccess.com.ar/event/naranjos-presenta-su-nuevo-disco-en-tempestad",
+        "https://www.pagina12.com.ar/273720-naranjos-somos-una-banda-existencialista/",
+        "https://indiehoy.com/agenda/naranjos-en-strummer/"
+      ]
+    },
+    {
+      "id": "mb:a1a1ff2e-9673-4f18-99ed-c5be65b051a6",
+      "mbid": "a1a1ff2e-9673-4f18-99ed-c5be65b051a6",
+      "artist": "畫室",
+      "title": "說話劇場",
+      "release_date": "2026-12-24",
+      "country": "TWN",
+      "place_genre": "Taiwan · indie folk-rock",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/73irCw8ycz0Ym60B2EzGNn",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ef248a32b934c4f89939c965",
+      "description": "畫室 (The WLTZ) began in 2024 as a solo project of Tseng Li (曾立), previously the singer of the Taiwanese band 熱寫生. It has since become a full band: guitarist 高旭佑, a bassist, a drummer and, from early 2026, keyboardist 宣萱. Their first EP, I Am Home Now, mixed driving guitar rock with country-folk and a little noise and trumpet. Their second, 看海的人, came as a hand-painted CD limited to 200 copies, and it sold out at a Taipei launch show.\n\n說話劇場 (\"Talk Theatre\" or \"Speaking Theatre\") is their first full-length album, released on Christmas Eve 2026. It is built around talking. Communication is the idea, and each song takes a different everyday exchange as its starting point. 〈門外漢〉 is about muttering to yourself, 〈順路指南〉 is about the phrases we use in passing, and 〈夜的時候〉 is a duet about two lovers or friends. 〈蝸牛〉 and 〈靜物的歌〉 look at the faces people show in society.\n\nThe band says it has moved beyond its folk starting point. There are more colours, a few key changes and a more song-shaped pop structure on 〈月光曲〉. Guitarist 高旭佑 contributes more songs than before, so there are now two lead vocalists. Wang Yu-chen (王昱辰, \"老王\"), who produced the previous EP, returns as producer. Artist 邱君婷 painted a cover image for each song, and the CD comes in a cloth-bound hardcover.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Album announcement in Blow (StreetVoice, Chinese)",
+          "url": "https://blow.streetvoice.com/92546/"
+        },
+        {
+          "title": "Album news on Benlin Marketing (Chinese)",
+          "url": "https://benlinmarketing.com/2026/12/28/thewltz/"
+        },
+        {
+          "title": "Article on the EP 看海的人 on LINE Today (Chinese)",
+          "url": "https://today.line.me/tw/v2/article/Vxj7y9y"
+        },
+        {
+          "title": "Introduction to the project's start in Blow (Chinese)",
+          "url": "https://blow.streetvoice.com/72322/"
+        }
+      ],
+      "sources": [
+        "https://blow.streetvoice.com/92546/",
+        "https://benlinmarketing.com/2026/12/28/thewltz/",
+        "https://today.line.me/tw/v2/article/Vxj7y9y"
+      ]
+    },
+    {
+      "id": "mb:c7e8fdf8-2ecc-4faf-9adb-85b813378a13",
+      "mbid": "c7e8fdf8-2ecc-4faf-9adb-85b813378a13",
+      "artist": "Califone",
+      "title": "Deceleration Three",
+      "release_date": "2026-12-25",
+      "country": "USA",
+      "place_genre": "USA · experimental instrumental",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/3OJHWzGfJgOETBSvdom9Tw",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731b40f534cfb44cc0299b0b6e",
+      "description": "Califone is a band led by Tim Rutili, who started it in Chicago in 1997 after his earlier group Red Red Meat broke up. Over the years it has become a shifting circle of collaborators, known for blending blues, folk and early Americana with experimental textures and electronics.\n\nDeceleration Three is the third in a series of instrumental records, following volumes released in 2002 and 2003. The series grew out of the band's work playing live scores to films. This one arrived without warning on Christmas Day 2026, 23 years after the last. Rutili recorded it at his home studio in Cedarpines Park, California, with Michael Krassner (piano, guitar, and mixing, recorded in Phoenix), Keith Kelly on woodwinds, Caleb Dailey on bass and electronics, Micah Dailey on suitcase and Geneva Harrison on percussion. Rutili himself plays pump organ, guitars, piano, a Casio SK-1, drum machines and field recordings.\n\nIt is two long pieces, \"Vanishing Rudy Davis\" (about 17 minutes) and \"Drops\" (about 15), with a short bonus track on the yellow vinyl. Bandcamp tags it as ambient, drone, improvised and spiritual. Rutili has reportedly called it a meditational, anti-anxiety record.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Deceleration Three on Bandcamp",
+          "url": "https://califonemusic.bandcamp.com/album/deceleration-three"
+        },
+        {
+          "title": "Califone on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Califone"
+        },
+        {
+          "title": "Report on the surprise release",
+          "url": "https://www.world-today-news.com/califone-surprise-releases-instrumental-album-deceleration-three-christmas-23-year-gap/"
+        }
+      ],
+      "sources": [
+        "https://califonemusic.bandcamp.com/album/deceleration-three",
+        "https://en.wikipedia.org/wiki/Califone",
+        "https://www.world-today-news.com/califone-surprise-releases-instrumental-album-deceleration-three-christmas-23-year-gap/"
+      ]
+    },
+    {
+      "id": "mb:c4779131-c755-498d-aaee-4130d8a98ca1",
+      "mbid": "c4779131-c755-498d-aaee-4130d8a98ca1",
+      "artist": "mike.",
+      "title": "4 The Family 2",
+      "release_date": "2026-12-23",
+      "country": "USA",
+      "place_genre": "USA · hip-hop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/45Zd2Tkz23eaAS3op5hVkj",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d57d1391dbd7c6298742a68f",
+      "description": "mike. is the new name of Mike Stud, born Michael Seander in Cranston, Rhode Island. He pitched for Duke and then Georgetown, and had surgery on his elbow along the way. In 2010 he recorded a joke rap on GarageBand for his teammates. \"College Humor\" went viral and led to a music career. His early records were often filed under \"frat rap\". After his 2018 album 4TheHomies, a 23-track project he has called especially personal, he dropped \"Stud\" and has since released music as mike.\n\n4 The Family 2 came out on 23 December 2026 and has 14 songs. It follows 4 The Family, issued earlier in 2026, and his label is listed as 4THEHOMIES Records. That name echoes his 2018 album. It sits in a busy year that also brought a collaboration with Stevie Daniels, stevie set vol. 1: red rocks, and the project #witwisd. I couldn't find a review or interview about the record. I can't tell you its themes, guests or sound, and the sequel's title is the only hint at its subject.\n\nHis catalogue mixes hip-hop with pop and country leanings. Earlier albums under the new name include the highs. (2021) and the lows. (2024).",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Mike Stud on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mike_Stud"
+        },
+        {
+          "title": "mike. on Apple Music",
+          "url": "https://music.apple.com/us/artist/mike/434664923"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mike_Stud",
+        "https://music.apple.com/us/artist/mike/434664923"
+      ]
+    },
+    {
+      "id": "apple:6837516026",
+      "mbid": null,
+      "artist": "Medikal",
+      "title": "Spaceship",
+      "release_date": "2026-11-27",
+      "country": "GHA",
+      "place_genre": "Ghana · hiplife / hip hop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/gh/album/spaceship/6837516026",
+      "spotify_url": "https://open.spotify.com/album/60zzSuIAXhU9MJWObXc2Gh",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739cba00cc5bb11f37e4ae5bb6",
+      "description": "Medikal, born Samuel Adu Frimpong in 1994, is a rapper from Sowutuom, a suburb of Accra. He played professional football for Sekondi Hasaacas before turning to music, and chose his stage name because he liked rapping about doctors, surgeons and hospitals. He is known for a fast delivery and quick wordplay, mixing English with Pidgin and Ghanaian slang.\n\nSpaceship came out on 27 November 2026 through Ziiki Media. I couldn't find interviews, reviews or liner notes, so what it is about and what the title means are unknown to me. It has 22 tracks, mostly short, between about two and three minutes, so it moves quickly. Only three songs have guests: Shatta Wale on \"Sika\", Cina Soul on \"My Baby\" and Dreynoxx on \"I'm The Man\". The rest is Medikal alone. Titles such as \"Lock In\", \"Call Of Duty 12\" and \"16 Rounds\" sit beside Twi-language ones like \"Obu Ne Mu\".\n\nThe music comes from hiplife, Ghana's blend of hip hop with local language and highlife traditions. Medikal has been one of its best-known names for a decade. Apple Music lists the album as Afrobeats, though his core style is rap.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Medikal on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Medikal"
+        },
+        {
+          "title": "Spaceship tracklist and credits on Afroyard",
+          "url": "https://afroyard.net/medikal-spaceship-album/"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Medikal",
+        "https://afroyard.net/medikal-spaceship-album/",
+        "https://music.apple.com/gh/album/spaceship/6837516026"
+      ]
+    },
+    {
+      "id": "apple:6832381363",
+      "mbid": null,
+      "artist": "2Baba",
+      "title": "Oldest Young Man",
+      "release_date": "2026-11-27",
+      "country": "NGA",
+      "place_genre": "Nigeria · afropop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ng/album/oldest-young-man/6832381363",
+      "spotify_url": "https://open.spotify.com/album/5sOp0DwINRjdszWiEpM4sz",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739a5591e20c388720831db339",
+      "description": "2Baba, formerly known as 2Face, is one of Nigeria's best-known pop singers. In the late 1990s he was part of the trio Plantashun Boiz with Faze and Blackface, a group a recent review credits with helping to prepare the ground for the Afrobeats generation. Since then he has built a solo career on a relaxed, melodic voice, and some of his songs have touched on political authority and public frustration in Nigeria.\n\nOldest Young Man is his ninth studio album and his first full-length release since Warriors in 2020. The title comes from his 51st birthday, when he called himself \"forever the oldest young man\". It has 15 tracks and runs for about 44 minutes. Faze returns on \"Thank God\", which opens in the Idoma language. The other guests are Kunmie, Fave, Mavo, Jumabee and Magnito.\n\nThe sound goes back to the melodic Afropop, R&B and highlife that have run through his career, with newer Afrobeats rhythms added. Highlife is a West African guitar-based style with a lilting, danceable pulse. Most songs are about romance, desire, commitment and disappointment. One Nigerian review found it a decent but cautious return, with \"Thank God\" as the highlight.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Review on AllAfrica (from The Conversation)",
+          "url": "https://allafrica.com/stories/202612160068.html"
+        },
+        {
+          "title": "Tracklist and featured artists on NotJustOk",
+          "url": "https://notjustok.com/news/official-tracklist-and-featured-artists-on-2babas-new-album-revealed/"
+        },
+        {
+          "title": "2Baba ends six-year album wait, on NotJustOk",
+          "url": "https://notjustok.com/songs/albums/2baba-oldest-young-man/"
+        }
+      ],
+      "sources": [
+        "https://allafrica.com/stories/202612160068.html",
+        "https://notjustok.com/news/official-tracklist-and-featured-artists-on-2babas-new-album-revealed/",
+        "https://music.apple.com/ng/album/oldest-young-man/6832381363",
+        "https://notjustok.com/songs/albums/2baba-oldest-young-man/"
+      ]
+    },
+    {
+      "id": "mb:c9f442c1-82de-4615-a4cd-744d19296875",
+      "mbid": "c9f442c1-82de-4615-a4cd-744d19296875",
+      "artist": "Dispatched",
+      "title": "Hundred Souls",
+      "release_date": "2026-12-27",
+      "country": "SWE",
+      "place_genre": "Sweden · melodic death metal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/0jXEh8ZghKCfTmW4gAT5ac",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273644fdbe6619fb3e56161affd",
+      "description": "Dispatched are a Swedish metal band from Södertälje, south-west of Stockholm, who have been going since 1991. They began with Blackshadows in 1994 and followed it with Motherwar in 2000 and Terrorizer in 2004. After a long gap they returned with Warfare in 2022, Metal in 2023 and Euroshima in 2024. The current line-up is Fredrik Karlsson on vocals and keyboards, guitarists Daniel Lundberg and Emil Larsson, and Dennis Nilsson on drums.\n\nHundred Souls is their ninth album. It came out digitally on 27 December 2026 and appears to be self-released. I found no interviews or reviews, so I can't say how it was made, who guested or what the title refers to. The ten tracks I found include \"Burning Up Inside\", \"Fight Back\", \"Dia de los Muertos\", \"Midgårdsormen\" (a Swedish name for the Midgard Serpent of Norse myth), \"Wolfpack\" and \"God of War\". Track listings differ between sites, so treat that list as provisional.\n\nThe band play melodic death metal. The genre grew out of Gothenburg and the wider Swedish scene in the early 1990s. It pairs harsh, growled vocals and fast drumming with twin-guitar melodies and, often, keyboards. Dispatched's keyboard players suggest they use those layers too. That is a guess from the line-up, not something I read about this album.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Dispatched on Spirit of Metal",
+          "url": "https://www.spirit-of-metal.com/en/band/Dispatched"
+        },
+        {
+          "title": "Hundred Souls listing on releaseMetal",
+          "url": "https://releasemetal.com/release/dispatched-hundred-souls-cmy5n0fxt0000lww7im67jnlk"
+        }
+      ],
+      "sources": [
+        "https://www.spirit-of-metal.com/en/band/Dispatched",
+        "https://releasemetal.com/release/dispatched-hundred-souls-cmy5n0fxt0000lww7im67jnlk"
+      ]
+    },
+    {
+      "id": "mb:65fd2a0c-d3c7-4b3f-aa96-7ad508165181",
+      "mbid": "65fd2a0c-d3c7-4b3f-aa96-7ad508165181",
+      "artist": "Cageyseetkaah",
+      "title": "Жить в согласии",
+      "release_date": "2026-12-25",
+      "country": "RUS",
+      "place_genre": "Russia · avant-garde death metal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/6TvZ9BMo1J14PFN6kUJvXu",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ff3b420be9dab2f060ebd049",
+      "description": "Cageyseetkaah is a one-name project from Irkutsk, the Siberian city near Lake Baikal. Its Bandcamp page calls it avant-garde progressive death metal. A small online review has also placed its sound somewhere between alternative metal and avant-garde death metal. Very little else is written about it, and I couldn't find who is in it or when it began.\n\nЖить в согласии translates as \"Living in Harmony\" or \"To Live in Accord\". It is listed on the artist's Bandcamp page next to the earlier albums Sense and Other: Volume II, and a track called Супер-век (\"Super-century\"). I found no track list, guest credits or account of how the album was made, so its themes remain a mystery.\n\nAvant-garde death metal keeps the heaviness of death metal, with its growled vocals and fast, dense playing. It then bends the structure with odd time signatures, abrupt changes of direction and unexpected textures. The name and the title suggest a project with a taste for the strange, but beyond the genre label I can't say more about how it sounds. The artist also links a second Bandcamp page, The Omazokhee Garden.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Cageyseetkaah on Bandcamp",
+          "url": "https://cageyseetkaah.bandcamp.com"
+        }
+      ],
+      "sources": [
+        "https://cageyseetkaah.bandcamp.com"
+      ]
+    }
+  ]
+}

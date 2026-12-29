@@ -40,3 +40,8 @@ What was tried while designing this, and what happened. Check these before reach
 ## Known gaps
 - Desert blues, Ethio-jazz and similar African music on small labels is still poorly covered. A manual "add this album" option could fill the gap later.
 - Artist countries come from MusicBrainz lookups. Some artists have no country recorded.
+
+## Added while building the pipeline (29 December 2026)
+- **MusicBrainz lookups** also answer 503 about half the time, even at one a second. Retrying with a growing wait gets through.
+- **MusicBrainz has Spotify links** on some releases (`/release/{mbid}?inc=url-rels`): 14 of the 26 albums in 2026-W51, but none of the African chart albums, which have no MusicBrainz ID. It's a useful fallback, but not a replacement for Spotify's search.
+- **Odesli (song.link)**, which turns an Apple or Deezer link into a Spotify one, has closed its public API (401 `PUBLIC_API_ACCESS_DEPRECATED`).

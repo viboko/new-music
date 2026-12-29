@@ -24,17 +24,16 @@ Out of scope for now: a listening log or ratings, adding albums to Spotify playl
 ```
 .github/workflows/weekly.yml   scheduled pipeline + manual trigger
 scripts/
-  fetch_listenbrainz.py        new releases (main source)
-  fetch_apple.py               African country charts
-  fetch_deezer.py              Deezer African album chart
-  filter.py                    clutter rules -> candidates.json
-  enrich.py                    MusicBrainz country, Spotify link + art, fallback art
-  validate.py                  schema check of a week file
-  build_index.py               regenerate data/index.json
+  gather.py                    the whole pipeline: `just gather`
+  sources.py                   ListenBrainz, Apple and Deezer, and the clutter rules
+  lookup.py                    Spotify links and covers, MusicBrainz countries
+  notes.py                     runs Claude Code to pick and describe
+  weeks.py                     checks the week files, rebuilds data/index.json
+  common.py                    caching, retries, text matching
   build-map/                   Node script -> site/map.json (run rarely)
   icons/                       source of the home-screen icons
 prompts/
-  pick-and-describe.md         instructions for the Claude Code step
+  pick.md, describe.md         instructions for the two Claude Code steps
 data/
   weeks/2026-W51.json          one file per week (see schema); W51 is the real first week
   index.json                   list of week files, newest first
@@ -43,28 +42,32 @@ site/
   index.html, app.js, style.css, map.json
   favicon.*, *icon*.png, site.webmanifest
   data -> ../data              symlink, so the site finds data/ locally
-tests/  fixtures/
+tests/
 justfile
 ```
 
-**`data/weeks/2026-W51.json` is real data, not a placeholder.** It's the first week, picked and written up by hand in the design chat, and it's already in the final schema with IDs: 20 MusicBrainz albums (`mb:` IDs with `mbid`), 4 from Apple and 2 from Deezer (`apple:`/`deezer:` IDs with `source_url`). Keep it. Its `spotify_url` values are null and its `sources` are empty: fill in `spotify_url` and Spotify covers by running `enrich` on it. Leave the notes as they are unless Matthew asks for them to be regenerated. `data/index.json` already lists it.
-
-The project starts now, not in 2027: the first automated run is **2026-W52** (19–25 December 2026), triggered by hand once the workflow works. The schedule takes over after that.
+**`data/weeks/2026-W51.json` is real data, not a placeholder.** It's the first week, picked and written up by hand in the design chat (`description_by` is `claude-chat-prototype`). Leave its notes as they are unless Matthew asks for them to be regenerated. `just spotify` fills in its missing Spotify links.
 
 ## 3. The weekly pipeline
 
-**Window:** the 7 days ending on the most recent Friday (Saturday to Friday). Week IDs are ISO weeks, e.g. `2026-W51`. The workflow also takes a manual `week` input for backfills and reruns. If a week's file already exists, skip it unless the input `force: true` is set.
+`just gather` runs all of it, locally or in Actions, and saves the week file. The workflow then opens and merges the PR.
 
-The window decides what gets fetched, not what's valid: albums released outside it are fine (agreed 28 December 2026), so `validate.py` mustn't reject them.
+**Window:** the last 7 days up to today, or the number of days given: `just gather 14`. It aims for 20 albums per 7 days (at least 3, at most 60).
+
+**Week files:** a run saves to the file for today's ISO week, such as `2026-W53`, and adds to it if it already exists. Albums already on the site, in any week, are never picked again. So runs can overlap, and manual and scheduled runs don't get in each other's way.
+
+The window decides what gets fetched, not what's valid: albums released outside it are fine (agreed 28 December 2026), so the checks don't reject them.
+
+**Resuming:** API responses and Claude's answers are kept in `data/cache/`, so running it again after a failure carries on from where it stopped.
 
 ### 3.1 Fetch
 
 **ListenBrainz fresh releases** (main source, free, no key):
-`GET https://api.listenbrainz.org/1/explore/fresh-releases/?release_date=<middle of window>&days=4&sort=release_date`
+`GET https://api.listenbrainz.org/1/explore/fresh-releases/?release_date=<middle of window>&days=<half the window, plus 1>&sort=release_date`
 It returns releases around the pivot date, from MusicBrainz data, with `release_group_primary_type`, `release_group_secondary_type`, `release_tags`, `artist_credit_name`, `release_group_mbid` and `caa_release_mbid`. Keep only releases dated inside the window. One request covers a whole week, about 750 KB. See `prototype/fetch_listenbrainz.py`.
 
 **Apple Music charts** (African coverage, free, no key):
-`GET https://rss.marketingtools.apple.com/api/v2/{cc}/music/most-played/50/albums.json` for `cc` in `ng, gh, ke, za, ci, sn`. Only ng, za and ci have been tested; skip any country whose feed fails. Keep albums released within the last 6 weeks and not featured before (the same rule as Deezer) whose `genres` include "African" or "Musique africaine". The genre filter removes the French rap that charts in Côte d'Ivoire. Each result gives `artworkUrl100` (swap in `600x600bb` for a bigger image) and an Apple `url`.
+`GET https://rss.marketingtools.apple.com/api/v2/{cc}/music/most-played/50/albums.json` for `cc` in `ng, gh, ke, za, ci, sn`. Only ng, za and ci have been tested; skip any country whose feed fails. Keep albums released within the last 6 weeks and not featured before (the same rule as Deezer) whose `genres` include "African" or "Musique africaine". Skip EPs, singles, DJ mixes and "Apple Music Live" sets, which Apple lists as albums. The genre filter removes the French rap that charts in Côte d'Ivoire. Each result gives `artworkUrl100` (swap in `600x600bb` for a bigger image) and an Apple `url`.
 
 **Deezer African album chart** (small bonus, free, no key):
 `GET https://api.deezer.com/editorial/2/charts`, using the `albums` part only. It usually has 1 or 2 albums, but they're the less mainstream kind, such as Malian kora or Congolese rumba. Look each one up (`/album/{id}`) for `release_date` and `record_type`. Accept these if released within the last 6 weeks and not featured before; they're rare enough to be worth keeping.
@@ -74,7 +77,7 @@ It returns releases around the pivot date, from MusicBrainz data, with `release_
 From the ListenBrainz results, keep only:
 
 - primary type `Album`
-- no secondary type, except `Live` and `Demo` when the artist is "established" (see enrich): the prototype's best picks included Phoebe Bridgers' demos and Yasmine Hamdan's live album
+- no secondary type, except `Live` and `Demo` when the artist is "established" (see Look up): the prototype's best picks included Phoebe Bridgers' demos and Yasmine Hamdan's live album
 - not "Various Artists"
 - not by an artist with 3 or more albums in the same window (prolific bedroom uploaders)
 - not obviously AI-generated (tags containing "ai" or "artificial intelligence")
@@ -82,32 +85,31 @@ From the ListenBrainz results, keep only:
 
 In the test week (12–18 December 2026), these rules cut 576 albums to about 350.
 
-### 3.3 Enrich
+### 3.3 Look up
 
 For each candidate:
 
-- **Country:** look up the artist in MusicBrainz (`/ws/2/artist/{mbid}?fmt=json&inc=url-rels`) for `country`/`area`, and record whether they have a Wikidata or Wikipedia link (`established: true`). Use lookups only: MusicBrainz search is being load-shed at the moment (see RESEARCH). That means up to 350 lookups at 1 per second, about 6 minutes, which is fine in Actions. Apple and Deezer albums get the country from the feed they came from.
-- **Spotify link and art:** use the client-credentials flow with `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET`, then `GET /v1/search?type=album&q=album:"<title>" artist:"<artist>"&limit=10` (10 is the maximum for development-mode apps). Accept a match only when the normalised artist and title match, ignoring case, accents, punctuation and bracketed suffixes. Take `external_urls.spotify` as `spotify_url` and the 640 px image as the cover. If nothing matches, set `spotify_url` to null; the site then falls back to a Spotify search link.
-- **Fallback art**, in order: Spotify, then Cover Art Archive (`https://coverartarchive.org/release-group/{mbid}/front-500`), then Apple or Deezer art for chart albums, then null (the site shows a coloured tile). Store URLs only; don't download images.
-- To keep the Claude step cheap, run enrich on the shortlist only, after the pick, if doing it before is too slow. The pick needs country and `established`, so do those first; Spotify can come after.
+- **Spotify link and cover:** search with the client-credentials flow, `GET /v1/search?type=album` (`limit` is at most 10 for development-mode apps). Accept a match only if the artist and title match, ignoring case, accents, punctuation and bracketed suffixes, and the release date is within 60 days. If search finds nothing, use the Spotify link on the MusicBrainz release if it has one. **Albums that aren't on Spotify are dropped**, because the site only uses direct links. Results are for the UK (`SPOTIFY_MARKET` changes that).
+- **Country:** look up the artist in MusicBrainz (`/ws/2/artist/{mbid}?inc=url-rels`) for their country, and whether they have a Wikidata or Wikipedia link (`established`). Lookups only, at most one a second, and it often answers 503, so retry. `Live` and `Demo` albums need an established artist.
 
 ### 3.4 Pick and describe (Claude Code)
 
-Run `anthropics/claude-code-action` with `claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}` and the prompt from `prompts/pick-and-describe.md`, giving it `candidates.json`. It must:
+`scripts/notes.py` runs `claude -p`, the same way locally and in Actions, rather than `claude-code-action`, so there's one path to test. It always uses the subscription and ignores `ANTHROPIC_API_KEY`. The model is Sonnet (`CLAUDE_MODEL` changes that).
 
-- **Pick** about 20 albums, aiming for at least 4 continents and no more than 3 from any one country. Include about 4 from the African sources when available, plus at least one less mainstream pick and at least one well-known artist. Avoid two albums by the same artist. Prefer albums over curiosities.
-- **Research** each pick with web search and write a **150–200 word** note: who the artist is and where from, what this record is, what it sounds like, and why it might be worth a listen. Plain, warm and specific, with no hype.
-- **Never invent anything.** If little can be found, say so in the note, keep it shorter, and describe only what is known (title meaning, genre tags, country). The notes in `data/weeks/2026-W51.json` show the tone, though they are shorter than wanted.
-- **List the URLs it used** in `sources`.
-- Write the result to `data/weeks/<week>.json` and nothing else.
+1. **Pick** (`prompts/pick.md`, no tools): choose the albums, plus some reserves, from the candidates.
+2. **Describe** (`prompts/describe.md`, web search and fetch only): one run per album, four at a time. It returns the note, "read more" links, sources, country and genre, or says the album isn't suitable, in which case a reserve takes its place.
 
-Then run `validate.py`. If validation fails, the workflow fails and nothing is merged.
+- **Notes** are usually 120–200 words, enough to be worth reading with no idea who the artist is. **Never invent anything**: if little is known, say so and write less.
+- **Links** are one to four pages about the artist or album, such as Wikipedia, a review or Bandcamp. The script drops any that don't exist.
+- Claude only supplies the writing. The artist, title, date, Spotify link and cover come from the APIs, and Claude can't write files, so web pages it reads can't change anything else.
+
+Each album is then checked (`scripts/weeks.py`), and left out if something's wrong. If fewer than half work out, nothing is saved and the run fails.
 
 ### 3.5 Publish
 
-- Commit the week file and the updated `data/index.json` on a branch `week/<week>`, open a PR titled "Albums <week>" with the picks listed in its body, and merge it (squash).
-- **Gotcha:** a PR merged with the default `GITHUB_TOKEN` doesn't trigger other workflows, so deploy Pages from the same workflow, in a job after the merge, using `actions/upload-pages-artifact` and `actions/deploy-pages`. The alternative is Matthew's existing GitHub App identity (he has scripts and a Claude Code skill for it), which would let a separate deploy workflow run on push. Ask him which he prefers; default to deploying in the same workflow.
-- The Pages artifact is `site/`. Its `data` symlink brings `data/` along, because `actions/upload-pages-artifact` follows symlinks.
+- `.github/workflows/weekly.yml` runs on Saturdays at 07:17 UTC, or by hand with a number of days. It opens a PR with the picks listed and squash-merges it.
+- The PR is raised by Matthew's GitHub App bot, so that merging it can trigger a deploy workflow. The default `GITHUB_TOKEN` can't do that.
+- **Not built yet:** the Pages deployment. The Pages artifact is `site/`. Its `data` symlink brings `data/` along, because `actions/upload-pages-artifact` follows symlinks.
 
 ## 4. Data schema
 
@@ -133,6 +135,7 @@ Then run `validate.py`. If validation fails, the workflow fails and nothing is m
       "cover_url": "https://i.scdn.co/image/…",
       "description": "…",
       "description_by": "claude",
+      "links": [{"title": "Jeezy on Wikipedia", "url": "https://…"}],
       "sources": ["https://…"]
     }
   ]
@@ -144,6 +147,8 @@ Then run `validate.py`. If validation fails, the workflow fails and nothing is m
 - `source`: `listenbrainz`, `apple` or `deezer`.
 - `mbid`: the MusicBrainz release-group ID, or null for chart albums that weren't matched to MusicBrainz.
 - `source_url`: the Apple Music or Deezer album page for chart albums; null for MusicBrainz ones.
+- `spotify_url`: always a direct album link. Only the first week may have nulls.
+- `links`: pages to read more, shown in the dialog. `sources`: what the note is based on.
 - A week file may have a free-text top-level `notes` field.
 
 `data/index.json` is `{"weeks": ["2026-W52", "2026-W51", …]}`. The site loads the index, then every week file. That's fine for a year: about 1,000 albums, about 1 MB in total.
@@ -154,7 +159,7 @@ Use `prototype/index.html` as the agreed design. Split it into `index.html`, `ap
 
 - **No header**, only the page title "New music". The Latest and Map tabs are round icon buttons floating at the bottom right. This replaces the prototype's title, intro and text tabs.
 - **Latest:** all albums from all weeks, grouped by `release_date`, newest first. Each day has a heading like "Fri 18 Dec" with a count, then a grid of cards: the cover, with a coloured tile and the artist name if there's no cover; then title, artist and `place_genre`. Show 7 days, then a "Load more" button that adds 7 more.
-- **Dialog:** the cover, title, artist, date and place line, the note, a small "Note written by Claude" label with the source links, and "Open in Spotify". That button uses `spotify_url`, or `https://open.spotify.com/search/<artist title>` if it's null. Close by button, Escape or clicking the backdrop.
+- **Dialog:** the cover, title, artist, date and place line, the note, "Read more" links, a small "Note written by Claude" label with any other sources, and "Open in Spotify". On a computer that opens the Spotify app (`spotify:album:<id>`), with a "Web player" link beside it; on a phone it's an ordinary link, which opens the app by itself. It never links to a search: with no `spotify_url`, there's no button. Close by button, Escape or clicking the backdrop.
 - **Map:** inline SVG built from `site/map.json`.
   - Between the title and the map is a bar with a rectangle for each month, from the earliest release to the latest. Dragging the ends of the selected region picks a contiguous run of months (at least one; all by default). It filters the map only, not Latest.
   - The world view is cropped to land (78°N to 56°S, Natural Earth projection, no Antarctica), with continents filled and a count badge on each.
@@ -167,37 +172,33 @@ Use `prototype/index.html` as the agreed design. Split it into `index.html`, `ap
 
 ## 6. Secrets and setup (for Matthew)
 
-- **Spotify:** create one Development Mode app (requires Premium) at developer.spotify.com, then add `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` as repo secrets. Client credentials need no user login.
-- **Claude:** run `claude setup-token` locally and add the result as `CLAUDE_CODE_OAUTH_TOKEN`. Install the Claude GitHub app on the repo (`/install-github-app` in Claude Code helps). The workflow needs `id-token: write`.
+- **Spotify:** create one Development Mode app (requires Premium) at developer.spotify.com, then add `SPOTIFY_CLIENT_ID` and `SPOTIFY_CLIENT_SECRET` to `.env` (copy `.env.example`) and as repo secrets. Client credentials need no user login.
+- **Claude:** run `claude setup-token` locally and add the result as the repo secret `CLAUDE_CODE_OAUTH_TOKEN`. To run locally, install the `claude` command and log in once.
+- **Bot:** add the variable `BOT_APP_CLIENT_ID` and the secret `BOT_APP_PRIVATE_KEY`, for a GitHub App installed on this repo with write access to contents and pull requests.
 - **Pages:** set Settings → Pages → Source to "GitHub Actions".
-- **Workflow permissions:** `contents: write`, `pull-requests: write`, `pages: write`, `id-token: write`.
 
 ## 7. justfile
 
 Write it in Matthew's usual format (see CLAUDE.md). Recipes needed, with names adapted to his conventions:
 
-- `fetch week` — run the three fetchers into `data/cache/<week>/`
-- `filter week` — produce `candidates.json`
-- `enrich week` — country, Spotify and art for candidates, or for an existing week file
-- `pick week` — run the Claude step locally with `claude -p` and the same prompt, for trying prompt changes before pushing
-- `week week` — run all of the above end to end, locally
-- `validate [file]` and `index` — schema check, and rebuild `data/index.json`
+- `gather [days]` — the whole pipeline
+- `candidates [days]` — list what `gather` would choose from, without asking Claude
+- `spotify` — fill in missing Spotify links in existing week files
+- `check` — check the week files, and rebuild `data/index.json`
 - `map` — rebuild `site/map.json` (`npm` in `scripts/build-map`)
 - `icons` — rebuild the favicon and home-screen icons
 - `dev` and `open` — serve the site locally, and the same but opening the browser
 - `test`
-- `run-workflow week` — trigger the GitHub workflow manually with `gh workflow run`
 
 ## 8. Build order
 
 1. Repo skeleton, justfile and the site rebuilt from the prototype, loading `data/weeks/2026-W51.json`. Deploy to Pages by hand once to check.
 2. The fetchers, filter and tests with fixtures (use `prototype/data/listenbrainz-2026-12-12_18.csv` and saved JSON).
 3. Enrich, including Spotify matching and tests. Run it on 2026-W51 to fill in `spotify_url` and covers; for chart albums, match on artist and title.
-4. The prompt and the local `pick` recipe. Tune it on the 2026-W51 candidates until the picks and notes are good.
-5. The workflow: schedule, manual trigger, PR, merge and deploy. Its first run is 2026-W52 via `workflow_dispatch`.
+4. The prompts and `just gather`. Tune them on a real run until the picks and notes are good.
+5. The workflow: schedule, manual trigger, PR and merge, then the Pages deployment.
 
 ## 9. Open questions for Matthew
 
-- Deploy in the same workflow, or use the GitHub App identity with a separate deploy workflow? Default: same workflow.
-- What time on Saturday to run? Suggest 07:00 UTC.
+- GitHub Pages on a private repo needs a paid plan. Pay, make the repo public, or host it elsewhere?
 - Should the picks lean towards anything, such as always including a classical or choral release when there is one? Default: no lean beyond the variety rules.
