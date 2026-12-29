@@ -8,7 +8,7 @@ Every Saturday morning, a GitHub Actions workflow:
 2. Filters out the clutter.
 3. Looks up each candidate's country, Spotify link and cover art.
 4. Runs Claude Code, on Matthew's subscription, to pick about 20 albums spread across regions and write a researched note on each.
-5. Writes the week's data file, opens a PR, merges it, and deploys the static site to GitHub Pages.
+5. Writes the week's data file, and opens a PR. Once Matthew merges it, the static site is deployed to GitHub Pages.
 
 The site shows every album added so far, in two views:
 
@@ -50,7 +50,7 @@ justfile
 
 ## 3. The weekly pipeline
 
-`just gather` runs all of it, locally or in Actions, and saves the week file. The workflow then opens and merges the PR.
+`just gather` runs all of it, locally or in Actions, and saves the week file. The workflow then opens the PR.
 
 **Window:** the last 7 days up to today, or the number of days given: `just gather 14`. It aims for 20 albums per 7 days (at least 3, at most 60).
 
@@ -107,8 +107,8 @@ Each album is then checked (`scripts/weeks.py`), and left out if something's wro
 
 ### 3.5 Publish
 
-- `.github/workflows/weekly.yml` runs on Saturdays at 07:17 UTC, or by hand with a number of days. It opens a PR with the picks listed and squash-merges it.
-- The PR is raised by Matthew's GitHub App bot, so that merging it can trigger a deploy workflow. The default `GITHUB_TOKEN` can't do that.
+- `.github/workflows/weekly.yml` runs on Saturdays at 07:17 UTC, or by hand with a number of days. It opens a PR with the picks listed, for Matthew to look over and merge: `main` requires an approval (agreed 29 December 2026). Merge it before the next run, or the two PRs will conflict in `data/index.json`.
+- The PR is raised by Matthew's GitHub App bot, because he can't approve a PR raised under his own account.
 - `.github/workflows/deploy.yml` then publishes `site/` to GitHub Pages at https://new-music.viboko.dev, on any change to the site or albums on `main`. The `data` symlink brings `data/` along, because `actions/upload-pages-artifact` follows symlinks.
 
 ## 4. Data schema
@@ -196,7 +196,7 @@ Write it in Matthew's usual format (see CLAUDE.md). Recipes needed, with names a
 2. The fetchers, filter and tests with fixtures (use `prototype/data/listenbrainz-2026-12-12_18.csv` and saved JSON).
 3. Enrich, including Spotify matching and tests. Run it on 2026-W51 to fill in `spotify_url` and covers; for chart albums, match on artist and title.
 4. The prompts and `just gather`. Tune them on a real run until the picks and notes are good.
-5. The workflow: schedule, manual trigger, PR and merge, then the Pages deployment.
+5. The workflow: schedule, manual trigger, PR, then the Pages deployment when it's merged.
 
 ## 9. Open questions for Matthew
 
