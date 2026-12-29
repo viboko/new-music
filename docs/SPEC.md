@@ -109,7 +109,7 @@ Each album is then checked (`scripts/weeks.py`), and left out if something's wro
 
 - `.github/workflows/weekly.yml` runs on Saturdays at 07:17 UTC, or by hand with a number of days. It opens a PR with the picks listed and squash-merges it.
 - The PR is raised by Matthew's GitHub App bot, so that merging it can trigger a deploy workflow. The default `GITHUB_TOKEN` can't do that.
-- **Not built yet:** the Pages deployment. The Pages artifact is `site/`. Its `data` symlink brings `data/` along, because `actions/upload-pages-artifact` follows symlinks.
+- `.github/workflows/deploy.yml` then publishes `site/` to GitHub Pages at https://new-music.viboko.dev, on any change to the site or albums on `main`. The `data` symlink brings `data/` along, because `actions/upload-pages-artifact` follows symlinks.
 
 ## 4. Data schema
 
