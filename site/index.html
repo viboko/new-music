@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New music</title>
+<meta name="description" content="A few picks from each week's new albums worldwide.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="New music">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div class="tabs" role="tablist" aria-label="View" aria-orientation="vertical">
+  <button role="tab" id="tab-latest" aria-controls="latest" aria-selected="true" aria-label="Latest" title="Latest">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg>
+  </button>
+  <button role="tab" id="tab-map" aria-controls="map-view" aria-selected="false" aria-label="Map" title="Map" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>
+  </button>
+</div>
+
+<main>
+  <section id="latest" role="tabpanel" aria-labelledby="tab-latest">
+    <div id="days"><p class="status">Loading albums…</p></div>
+    <button class="more" id="more" hidden></button>
+  </section>
+
+  <section id="map-view" role="tabpanel" aria-labelledby="tab-map" hidden>
+    <div class="map-bar">
+      <button id="back" hidden>← World</button>
+      <h2 id="map-title">Albums by continent</h2>
+    </div>
+    <div id="months" class="months" role="group" aria-label="Months shown on the map" hidden></div>
+    <svg id="map" role="group" aria-labelledby="map-title"></svg>
+    <div id="map-list"></div>
+  </section>
+</main>
+
+<footer>Cover art from Spotify, Cover Art Archive, Apple Music and Deezer; missing covers show a coloured tile. Release data from MusicBrainz and ListenBrainz. Map borders from Natural Earth.</footer>
+
+<dialog id="album" aria-labelledby="album-title"></dialog>
+</body>
+</html>
