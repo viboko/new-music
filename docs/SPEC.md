@@ -87,7 +87,7 @@ In the test week (12–18 December 2026), these rules cut 576 albums to about 35
 
 ### 3.3 Look up
 
-For each candidate:
+**Spotify limits a personal app's total requests** and blocks it for about a day if it goes over, so only the albums Claude picks are looked up there, one at a time, until there are enough. Every candidate is looked up on MusicBrainz first, before the pick.
 
 - **Spotify link and cover:** search with the client-credentials flow, `GET /v1/search?type=album` (`limit` is at most 10 for development-mode apps). Accept a match only if the artist and title match, ignoring case, accents, punctuation and bracketed suffixes, and the release date is within 60 days. If search finds nothing, use the Spotify link on the MusicBrainz release if it has one. **Albums that aren't on Spotify are dropped**, because the site only uses direct links. Results are for the UK (`SPOTIFY_MARKET` changes that).
 - **Country:** look up the artist in MusicBrainz (`/ws/2/artist/{mbid}?inc=url-rels`) for their country, and whether they have a Wikidata or Wikipedia link (`established`). Lookups only, at most one a second, and it often answers 503, so retry. `Live` and `Demo` albums need an established artist.
@@ -96,7 +96,7 @@ For each candidate:
 
 `scripts/notes.py` runs `claude -p`, the same way locally and in Actions, rather than `claude-code-action`, so there's one path to test. It always uses the subscription and ignores `ANTHROPIC_API_KEY`. The model is Sonnet (`CLAUDE_MODEL` changes that).
 
-1. **Pick** (`prompts/pick.md`, no tools): choose the albums, plus some reserves, from the candidates.
+1. **Pick** (`prompts/pick.md`, no tools): choose the albums, plus as many reserves, from the candidates. Reserves replace any that aren't on Spotify.
 2. **Describe** (`prompts/describe.md`, web search and fetch only): one run per album, four at a time. It returns the note, "read more" links, sources, country and genre, or says the album isn't suitable, in which case a reserve takes its place.
 
 - **Notes** are usually 120–200 words, enough to be worth reading with no idea who the artist is. **Never invent anything**: if little is known, say so and write less.

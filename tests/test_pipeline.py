@@ -249,9 +249,8 @@ class WholeRun(unittest.TestCase):
         def ask(prompt, schema, tools=""):
             if schema is notes.PICKS:
                 self.assertNotIn("{{", prompt)
-                self.assertNotIn('"mb:g30"', prompt)  # not on Spotify
                 self.assertNotIn('"mb:g31"', prompt)  # a live album by someone unknown
-                return {"picks": [f"mb:g{n}" for n in range(1, 21)], "reserves": ["mb:g21", "mb:g22"]}
+                return {"picks": [f"mb:g{n}" for n in range(1, 20)] + ["mb:g30"], "reserves": ["mb:g21", "mb:g22", "mb:g23", "mb:g24"]}
             return note(suitable='"Title 5"' not in prompt)
 
         with tempfile.TemporaryDirectory() as folder:
@@ -271,8 +270,11 @@ class WholeRun(unittest.TestCase):
             week = json.loads((data / "weeks" / f"{name}.json").read_text(encoding="utf-8"))
             self.assertEqual(json.loads((data / "index.json").read_text()), {"weeks": [name]})
             self.assertEqual(weeks.check({name: week}), [])
-        self.assertEqual(len(week["albums"]), 20)
-        self.assertIn("mb:g21", [album["id"] for album in week["albums"]])
+        ids = [album["id"] for album in week["albums"]]
+        self.assertEqual(len(ids), 20)
+        self.assertNotIn("mb:g30", ids)  # not on Spotify, so g21 takes its place, and g22 replaces the unsuitable g5
+        self.assertEqual(ids[-2:], ["mb:g21", "mb:g22"])
+        self.assertEqual(spotify.find.call_count, 22)  # Spotify limits requests, so the rest are never looked up
         self.assertEqual(week["albums"][0]["cover_url"], "https://i.scdn.co/image/x")
 
 

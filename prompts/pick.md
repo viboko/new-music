@@ -1,6 +1,6 @@
 You're choosing albums for a personal web page that helps one person hear more new music from around the world. They usually know nothing about the artists, and enjoy variety and surprises.
 
-Pick {{count}} albums from the candidates below, then {{reserves}} reserves in case some picks fall through. Return their `id` values, exactly as written.
+Pick {{count}} albums from the candidates below, then {{reserves}} reserves. Many new albums aren't on Spotify, and those will be replaced with reserves in the order you list them, so choose and mix the reserves with the same care. Return their `id` values, exactly as written.
 
 Aim for:
 - A spread of regions: at least 4 continents, and no more than 3 albums from one country.

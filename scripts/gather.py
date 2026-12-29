@@ -22,23 +22,32 @@ ALBUMS_PER_WEEK = 20
 MOST_ALBUMS = 60
 
 
-def add_lookups(candidates, spotify, musicbrainz):
-    """Keep the albums that are on Spotify, adding their links and covers, and what's known about the artists."""
+def add_artists(candidates, musicbrainz):
+    """Add what's known about each artist. Leaves out live albums and demos by little-known ones."""
     kept = []
     for done, album in enumerate(candidates, 1):
         if done % 50 == 0:
             log(f"  {done} of {len(candidates)}")
+        artist = musicbrainz.artist(album["artist_mbids"][0]) if album.get("artist_mbids") else {}
+        if album["type"] not in ("Live", "Demo") or artist.get("established"):
+            kept.append({**album, **artist})
+    return kept
+
+
+def on_spotify(albums, spotify, musicbrainz):
+    """Yield the albums that are on Spotify, with their links and covers.
+
+    Spotify limits how many requests a personal app can make, so this looks each album up only when it's needed.
+    """
+    for album in albums:
         match = spotify.find(album)
         if not match and album.get("release_mbid"):
             linked = musicbrainz.spotify_id(album["release_mbid"])
             match = spotify.album(linked) if linked else None
-        if not match:
-            continue
-        artist = musicbrainz.artist(album["artist_mbids"][0]) if album.get("artist_mbids") else {}
-        if album["type"] in ("Live", "Demo") and not artist.get("established"):
-            continue
-        kept.append({**album, **artist, "spotify_url": match["spotify_url"], "cover_url": match["cover_url"] or album["cover_url"]})
-    return kept
+        if match:
+            yield {**album, "spotify_url": match["spotify_url"], "cover_url": match["cover_url"] or album["cover_url"]}
+        else:
+            log(f"  Skipped {album['artist']} – {album['title']}: not on Spotify")
 
 
 def finished_album(album, note):
@@ -76,13 +85,12 @@ def gather(days, only_candidates=False):
     end = dt.date.today()
     start = end - dt.timedelta(days=days)
     count = min(MOST_ALBUMS, max(3, round(days * ALBUMS_PER_WEEK / 7)))
-    spotify, musicbrainz = Spotify(), MusicBrainz()
+    spotify, musicbrainz = None if only_candidates else Spotify(), MusicBrainz()
 
     log(f"Finding albums released from {start} to {end}")
     candidates = find_candidates(start, end, weeks.featured(weeks.load_weeks()))
-    log(f"Looking up {len(candidates)} albums on Spotify and MusicBrainz (several minutes the first time)")
-    candidates = add_lookups(candidates, spotify, musicbrainz)
-    log(f"  {len(candidates)} are on Spotify")
+    log(f"Looking up {len(candidates)} albums' artists on MusicBrainz (several minutes the first time)")
+    candidates = add_artists(candidates, musicbrainz)
     if only_candidates:
         for album in candidates:
             log(f"{album['release_date']}  {album['artist']} – {album['title']}  ({album.get('country') or album.get('chart') or 'country unknown'})")
@@ -92,9 +100,9 @@ def gather(days, only_candidates=False):
 
     log(f"Asking Claude to pick about {count}")
     chosen = pick(candidates, count)
-    log("Researching and writing the notes")
+    log("Finding them on Spotify, then researching and writing the notes")
     known, albums = weeks.countries(), []
-    for album, note in write_notes(chosen, count):
+    for album, note in write_notes(on_spotify(chosen, spotify, musicbrainz), count):
         album = finished_album(album, note)
         problems = weeks.problems_with(album, known)
         if problems:
