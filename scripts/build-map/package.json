@@ -1,0 +1,16 @@
+{
+  "name": "build-map",
+  "private": true,
+  "type": "module",
+  "description": "Builds site/map.json from Natural Earth data. Run it with `just map`.",
+  "scripts": {
+    "build": "node build-map.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "topojson-client": "^3.1.0",
+    "topojson-simplify": "^3.0.3",
+    "world-atlas": "^2.0.2",
+    "world-countries": "^5.1.0"
+  }
+}
