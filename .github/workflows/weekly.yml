@@ -1,0 +1,82 @@
+name: Weekly albums
+
+# Every Saturday morning, or on demand from the Actions tab: finds new albums, has Claude pick some and write about
+# them (what `just gather` runs), then opens a PR with them as the bot app and merges it. See docs/SPEC.md.
+on:
+  schedule:
+    - cron: "17 7 * * 6"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: How many days to look back
+        default: "7"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-albums
+
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3 # v4.0.0
+
+      - name: Install Claude Code
+        run: npm install --global @anthropic-ai/claude-code
+
+      - name: Run the tests
+        run: just test
+
+      - name: Gather albums
+        env:
+          DAYS: ${{ inputs.days || '7' }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: just gather "$DAYS"
+
+      - name: Check the week files
+        run: just check
+
+      - name: Get a token for the bot
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - name: Open a PR and merge it
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          APP_SLUG: ${{ steps.app-token.outputs.app-slug }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Albums $(date +%G-W%V)"
+          branch="albums/$(date +%G-W%V)-$RUN_ID"
+          bot_id=$(gh api "users/${APP_SLUG}[bot]" --jq .id)
+          git config user.name "${APP_SLUG}[bot]"
+          git config user.email "${bot_id}+${APP_SLUG}[bot]@users.noreply.github.com"
+          git switch -q -c "$branch"
+          git add data/weeks data/index.json
+          git commit -q -m "$title"
+
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" push -q origin "$branch"
+
+          { cat data/cache/summary.md; printf '\nGathered by [this run](%s).\n' "$RUN_URL"; } > body.md
+          cat body.md >> "$GITHUB_STEP_SUMMARY"
+          gh pr create --repo "$REPO" --base main --head "$branch" --title "$title" --body-file body.md
+          gh pr merge "$branch" --repo "$REPO" --squash --delete-branch

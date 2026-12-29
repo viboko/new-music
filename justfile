@@ -17,6 +17,26 @@ open port="8620":
     (sleep 1 && open "http://localhost:{{port}}") &
     just dev {{port}}
 
+# Find, pick and write about new albums from the last few days and add them to the site, e.g. `just gather 14` (needs Spotify keys in .env, and `claude` logged in)
+gather days="7":
+    python3 scripts/gather.py {{days}}
+
+# List the albums `just gather` would choose from, without asking Claude
+candidates days="7":
+    python3 scripts/gather.py {{days}} --candidates
+
+# Fill in missing Spotify links in the existing week files
+spotify:
+    python3 scripts/gather.py --spotify
+
+# Check every week file, and rebuild data/index.json
+check:
+    python3 scripts/weeks.py
+
+# Run the tests
+test:
+    python3 -m unittest discover tests
+
 # Rebuild site/map.json, the continent and country shapes (only needed if scripts/build-map changes)
 map: install
     npm run build --prefix scripts/build-map

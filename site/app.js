@@ -89,18 +89,42 @@ function card(album, { showDate = false } = {}) {
 const grid = (albums, options) =>
   el('div', { className: 'grid' }, ...albums.map(album => card(album, options)));
 
-function spotifyUrl(album) {
-  const withoutBrackets = text => text.replace(/\s*\(.*?\)/g, '').trim() || text;
-  return webUrl(album.spotify_url)
-    ?? `https://open.spotify.com/search/${encodeURIComponent(`${withoutBrackets(album.artist)} ${withoutBrackets(album.title)}`)}`;
+const newTab = { target: '_blank', rel: 'noopener' };
+const onDesktop = matchMedia('(hover: hover) and (pointer: fine)');
+
+/**
+ * Links to the album on Spotify. On a computer the button opens the app, with a link for the web player in case it
+ * isn't installed. Phones open the app from an ordinary link by themselves.
+ */
+function spotifyLinks(album) {
+  const id = webUrl(album.spotify_url)?.match(/open\.spotify\.com\/album\/(\w+)/)?.[1];
+  if (!id) return [];
+  const web = `https://open.spotify.com/album/${id}`;
+  const label = '▶ Open in Spotify';
+  if (!onDesktop.matches) return [el('a', { className: 'spotify', href: web, ...newTab }, label)];
+  return [
+    el('a', { className: 'spotify', href: `spotify:album:${id}` }, label),
+    el('a', { className: 'web-player', href: web, ...newTab }, 'Web player'),
+  ];
+}
+
+const siteName = url => new URL(url).hostname.replace(/^www\./, '');
+
+function readMore(album) {
+  const links = (album.links ?? []).filter(link => webUrl(link.url));
+  if (!links.length) return [];
+  return [el('div', { className: 'read-more' },
+    el('h3', {}, 'Read more'),
+    el('ul', {}, ...links.map(({ title, url }) => el('li', {}, el('a', { href: url, ...newTab }, title || siteName(url))))))];
 }
 
 function credit(album) {
   const line = el('p', { className: 'credit' }, 'Note written by Claude');
-  const sources = (album.sources ?? []).filter(webUrl);
+  // Leave out sources that are already under "Read more".
+  const shown = new Set((album.links ?? []).map(link => link.url));
+  const sources = (album.sources ?? []).filter(url => webUrl(url) && !shown.has(url));
   sources.forEach((url, i) => {
-    const link = el('a', { href: url, target: '_blank', rel: 'noopener' }, new URL(url).hostname.replace(/^www\./, ''));
-    line.append(i ? ', ' : '. Sources: ', link);
+    line.append(i ? ', ' : `. ${shown.size ? 'Other sources' : 'Sources'}: `, el('a', { href: url, ...newTab }, siteName(url)));
   });
   return line;
 }
@@ -113,14 +137,14 @@ function openAlbum(album) {
   dialog.replaceChildren(el('div', { className: 'detail' },
     art(album),
     el('div', {},
-      el('h2', { id: 'album-title', dir: 'auto' }, album.title),
+      // Focus goes to the title, or a phone would scroll straight to the first link.
+      el('h2', { id: 'album-title', dir: 'auto', tabIndex: -1, autofocus: true }, album.title),
       el('p', { className: 'artist', dir: 'auto' }, album.artist),
       el('p', { className: 'meta' }, `${date} · ${album.place_genre}`)),
     el('p', { className: 'note' }, album.description),
+    ...readMore(album),
     credit(album),
-    el('div', { className: 'actions' },
-      el('a', { className: 'spotify', href: spotifyUrl(album), target: '_blank', rel: 'noopener' }, '▶ Open in Spotify'),
-      close)));
+    el('div', { className: 'actions' }, ...spotifyLinks(album), close)));
   dialog.showModal();
 }
 
