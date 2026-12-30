@@ -8,7 +8,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from common import DAY, PipelineError, USER_AGENT, cached, fetch, get_json, normalise, without_brackets
+from common import DAY, PipelineError, USER_AGENT, cached, fetch, normalise, without_brackets
 
 SPOTIFY_ALBUM = re.compile(r"^https://open\.spotify\.com/(?:intl-\w+/)?album/([A-Za-z0-9]{22})\b")
 CLOSE_ENOUGH = dt.timedelta(days=60)
@@ -60,6 +60,9 @@ def spotify_id_from(urls):
 # ---------- Spotify ----------
 
 class Spotify:
+    """Personal apps have a limit on their total requests, so make as few as possible. See docs/RESEARCH.md."""
+    last_request = 0.0
+
     def __init__(self):
         client, secret = os.environ.get("SPOTIFY_CLIENT_ID"), os.environ.get("SPOTIFY_CLIENT_SECRET")
         if not client or not secret:
@@ -78,7 +81,13 @@ class Spotify:
 
     def get(self, path, **query):
         query = urllib.parse.urlencode({**query, "market": self.market})
-        return get_json(f"https://api.spotify.com/v1/{path}?{query}", DAY, self.headers)
+        url = f"https://api.spotify.com/v1/{path}?{query}"
+
+        def request():
+            time.sleep(max(0, self.last_request + 1 - time.monotonic()))
+            self.last_request = time.monotonic()
+            return fetch(urllib.request.Request(url, headers=self.headers))
+        return cached("http", url, DAY, request)
 
     def find(self, album):
         """The matching Spotify album's link and cover, or None."""

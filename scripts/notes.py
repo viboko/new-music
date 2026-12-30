@@ -9,6 +9,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from itertools import islice
 
 from common import DAY, PipelineError, ROOT, cached, log, normalise
 
@@ -70,7 +71,7 @@ def pick(candidates, count, ask=ask_claude):
     """Choose the albums to feature, best first, followed by some reserves."""
     fields = ("id", "artist", "title", "release_date", "type", "country", "established", "tags", "chart")
     lines = [json.dumps({key: album[key] for key in fields if album.get(key)}, ensure_ascii=False) for album in candidates]
-    reserves = max(3, count // 4)
+    reserves = count  # around half of all new albums aren't on Spotify
     answer = ask(prompt_from("pick.md", count=count, reserves=reserves, candidates="\n".join(lines)), PICKS)
     by_id = {album["id"]: album for album in candidates}
     chosen, artists = [], set()
@@ -108,10 +109,12 @@ def link_works(url):
 
 def write_notes(chosen, count, describe_one=describe, check=link_works):
     """Describe albums until there are enough, using reserves for any that turn out to be unsuitable."""
-    finished, queue = [], list(chosen)
+    finished, queue = [], iter(chosen)
     with ThreadPoolExecutor(AT_ONCE) as pool:
-        while queue and len(finished) < count:
-            batch, queue = queue[:count - len(finished)], queue[count - len(finished):]
+        while len(finished) < count:
+            batch = list(islice(queue, count - len(finished)))
+            if not batch:
+                break
             jobs = [(album, pool.submit(describe_one, album)) for album in batch]
             for album, job in jobs:
                 name = f"{album['artist']} – {album['title']}"

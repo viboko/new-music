@@ -70,7 +70,7 @@ def fetch(request, attempts=6, timeout=60):
             wait = error.headers.get("Retry-After") or ""
             wait = int(wait) if wait.isdigit() else 2 ** attempt
             if wait > 120:
-                raise PipelineError(f"{request.host} asks us to wait {wait} seconds. Try again later.")
+                raise PipelineError(f"{request.host} has had too many requests and won't take more for {wait / HOUR:.1f} hours. Try again then.")
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
             if attempt == attempts:
                 raise
