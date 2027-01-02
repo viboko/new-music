@@ -2,9 +2,9 @@
   "week": "2026-W53",
   "window": {
     "from": "2026-12-22",
-    "to": "2026-12-29"
+    "to": "2027-01-02"
   },
-  "generated_at": "2026-12-29T13:20:47Z",
+  "generated_at": "2027-01-02T11:17:42Z",
   "albums": [
     {
       "id": "apple:6831560084",
@@ -657,6 +657,746 @@
       ],
       "sources": [
         "https://cageyseetkaah.bandcamp.com"
+      ]
+    },
+    {
+      "id": "apple:6837477329",
+      "mbid": null,
+      "artist": "Zinoleesky",
+      "title": "Euphoria",
+      "release_date": "2026-12-04",
+      "country": "NGA",
+      "place_genre": "Nigeria · street-pop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ng/album/euphoria/6837477329",
+      "spotify_url": "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731085087833d95fabd9db53c9",
+      "description": "Zinoleesky (born Oniyide Azeez) is a singer and rapper from Agege, in northern Lagos, who got noticed by posting freestyles online. He is a leading name in Nigerian street-pop, a plain-spoken, local-language strand of pop whose roots include fuji, apala and highlife. His parents were fuji fans, and that influence runs through his music alongside amapiano, the South African club style.\n\nEuphoria is a nine-track, roughly 22-minute EP, and his first major release on his own label, Zinodict Music, after starting out with Naira Marley's Marlian Music. It sets upbeat songs against more reflective ones. \"Loner\", with Kizz Daniel, deals with the isolation that can come with fame, while \"Voices\" turns to family, faith and prayer. \"Banku Riddim\" brings out Banku, his mischievous party-loving alter ego.\n\nQing Madi joins him on the flirtatious \"Sisi Eko\" and Adekunle Gold on \"Fast Fast\", a song about ambition and hard work. Babybeats and Niphkeys, the latter a key creative partner for years, are among the producers.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Music In Africa on the release of Euphoria",
+          "url": "https://musicinafrica.net/magazine/nigeria-zinoleesky-releases-nine-track-ep-euphoria-in-independent-music-chapter/"
+        },
+        {
+          "title": "Cover story on Zinoleesky and street-pop in The Native",
+          "url": "https://thenativemag.com/cover-story/zinoleeskys-reign/"
+        },
+        {
+          "title": "Interview feature in Nataal",
+          "url": "https://nataal.com/zinoleesky"
+        },
+        {
+          "title": "Zinoleesky on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zinoleesky"
+        }
+      ],
+      "sources": [
+        "https://musicinafrica.net/magazine/nigeria-zinoleesky-releases-nine-track-ep-euphoria-in-independent-music-chapter/",
+        "https://thenativemag.com/cover-story/zinoleeskys-reign/",
+        "https://nataal.com/zinoleesky",
+        "https://en.wikipedia.org/wiki/Zinoleesky",
+        "https://www.davinciblog.ng/zinoleesky-euphoria-ep-tracklist-qing-madi-kizz-daniel-adekunle-gold-zinodict-music/",
+        "https://open.spotify.com/album/5KRoyDBAT9stJPcQiWesRW"
+      ]
+    },
+    {
+      "id": "mb:8d6bc63d-3dfb-405b-82c0-b020018702cb",
+      "mbid": "8d6bc63d-3dfb-405b-82c0-b020018702cb",
+      "artist": "Ensamble XalArpa",
+      "title": "Entre Sueños y Cuerdas",
+      "release_date": "2027-01-01",
+      "country": "MEX",
+      "place_genre": "Mexico · harp ensemble",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/4yu6lWIUeA69CrMYf4ykNy",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27367a39d27941f46ec58986810",
+      "description": "XalArpa is a harp ensemble from Xalapa, the capital of the Mexican state of Veracruz, and has been billed as the city's municipal ensemble. The name folds the city and the instrument (arpa) into one word. It has played at Xalapa's festival honouring Alberto de la Rosa, the harpist who founded the long-running folk group Tlen Huicani, and a children's XalArpa ensemble has appeared there too. One of its 2024 concerts was titled From Mexico to Paraguay, linking two countries with strong harp traditions.\n\nThe album's title means Between Dreams and Strings. I found little about the record itself: no reviews, notes on the players or account of how it was made, so how it sounds remains to be heard.\n\nThe background is worth knowing. Veracruz is home to the arpa jarocha, a large wooden harp without pedals, usually played standing. One hand takes the bass while the other spins melodies and arpeggios higher up. It is a central voice of son jarocho, a regional style with Spanish, Indigenous and African roots, where it plays alongside small guitars called jaranas.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "The arpa jarocha on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arpa_jarocha"
+        },
+        {
+          "title": "Alberto de la Rosa on the jarocho harp, Universidad Veracruzana (Spanish)",
+          "url": "https://www.uv.mx/prensa/general/el-arpa-jarocha-tradicion-que-trasciende-generaciones-alberto-de-la-rosa/"
+        },
+        {
+          "title": "XalArpa at Xalapa's 2024 harp festival, Crónica del Poder (Spanish)",
+          "url": "https://cronicadelpoder.com/2024/06/04/invita-ayuntamiento-a-segunda-edicion-del-festival-alberto-de-la-rosa/"
+        },
+        {
+          "title": "Son jarocho on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Son_jarocho"
+        }
+      ],
+      "sources": [
+        "https://cronicadelpoder.com/2024/06/04/invita-ayuntamiento-a-segunda-edicion-del-festival-alberto-de-la-rosa/",
+        "https://sigloxxi.live/invita-ayuntamiento-de-xalapa-a-la-segunda-edicion-del-festival-alberto-de-la-rosa/",
+        "https://sinfronteras.mx/xalapa/inicia-el-festival-alberto-de-la-rosa-2/",
+        "https://billieparkernoticias.com/regresa-el-festival-alberto-de-la-rosa-en-xalapa/",
+        "https://en.wikipedia.org/wiki/Arpa_jarocha",
+        "https://www.uv.mx/prensa/general/el-arpa-jarocha-tradicion-que-trasciende-generaciones-alberto-de-la-rosa/",
+        "https://tinnitist.com/2026/12/27/next-week-in-music-december-28-january-3-the-long-list-165-releases-on-the-way/"
+      ]
+    },
+    {
+      "id": "mb:c6462ec4-5bd3-45a8-bb9c-6d33d48f88df",
+      "mbid": "c6462ec4-5bd3-45a8-bb9c-6d33d48f88df",
+      "artist": "Ulver",
+      "title": "Neverland II",
+      "release_date": "2026-12-31",
+      "country": "NOR",
+      "place_genre": "Norway · atmospheric electronica",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/3tKj4M4dFLQed7PaBMnwSY",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dc7424e8b41b824e00f74dd7",
+      "description": "Ulver (Norwegian for \"wolves\") formed in Oslo in 1993, led by singer Kristoffer Rygg. They began by playing black metal steeped in folklore, then spent the following decades refusing to stay put, moving through electronic music, ambient, film soundtracks and 1960s psychedelia covers.\n\nNeverland II, their fifteenth studio album, is the middle or next step of a planned trilogy. It arrived on New Year's Eve 2026, a year after the first part appeared as a surprise. That one drifted dreamily and largely without words; this one heads into darker country, with more of a physical, rock-band presence. Rygg and Ole Aleksander Halstensgård recorded it in Oslo.\n\nExpect rolling synthesisers, glinting guitars and dusty breakbeats. \"Shadows of '96\" starts with glassy tones and a hesitant organ before finding its pulse, while \"Sword and Shroud\" brings in Middle Eastern-sounding winds over a hard, heavy groove. Rygg's voice returns on \"Ouroboros (Mantra)\", a chant-like plea named after the ancient image of a serpent eating its tail. Elsewhere there are misty moors, empty streets and a strong whiff of nostalgia.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Ulver on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ulver"
+        },
+        {
+          "title": "Neverland II on Ulver's Bandcamp",
+          "url": "https://ulver.bandcamp.com/album/neverland-ii"
+        },
+        {
+          "title": "Album announcement at Side-Line",
+          "url": "https://www.side-line.com/ulver-neverland-ii-album/"
+        }
+      ],
+      "sources": [
+        "https://ulver.bandcamp.com/album/neverland-ii",
+        "https://www.side-line.com/ulver-neverland-ii-album/",
+        "https://en.wikipedia.org/wiki/Ulver",
+        "https://chaoszine.net/ulver-announce-new-album-neverland-ii-and-unveil-lead-single-shadows-of-96/",
+        "https://metalnerd.net/ulver-detail-new-album-neverland-ii-share-shadows-of-96/",
+        "https://www.grimmgent.com/albumreviews/ulver-neverland/"
+      ]
+    },
+    {
+      "id": "apple:6847132955",
+      "mbid": null,
+      "artist": "Sidy Diop",
+      "title": "Next Level",
+      "release_date": "2026-12-14",
+      "country": "SEN",
+      "place_genre": "Senegal · mbalax",
+      "source": "apple",
+      "source_url": "https://music.apple.com/sn/album/next-level/6847132955",
+      "spotify_url": "https://open.spotify.com/album/3AQDWPUm4RIteWYvSior07",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27310d56506b82c14294b2c3233",
+      "description": "Sidy Diop is a singer and songwriter from Pikine, a busy suburb of Dakar. Many young people around him were drawn to hip-hop, but he chose mbalax, Senegal's dominant popular dance music, known for its intricate, driving percussion. He began making his name in 2017, released his first album, Ndortel, in 2018, and is known for a melodious voice, a lively stage presence and romantic songs that bring Afropop into the mix.\n\nNext Level, released in December 2026 on the 5 Étoiles Music label, is a generous set: 11 tracks running to about an hour and three quarters. Diop is the only artist billed on them. Detailed accounts of the album's making and themes are hard to find, but its track list includes Tiékaté Boy, a song about love that marked his return in late 2025, after he had cut back on performing following his marriage. Wayadi Love, a passionate love story that pairs modern sounds with Senegalese rhythms, appeared as a single in July 2026.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Short profile of Sidy Diop on Music In Africa (French)",
+          "url": "https://www.musicinafrica.net/node/31915"
+        },
+        {
+          "title": "Interview feature on Africa24 TV (French)",
+          "url": "https://africa24tv.com/linvite-du-journal-sidy-diop-chanteur-compositeur-senegal-jai-appris-a-etre-un-leader-a-travers-la-musique/"
+        },
+        {
+          "title": "Senego on the single Wayadi Love (French)",
+          "url": "https://senego.com/sidy-diop-devoile-wayadi-love-un-single-melant-sonorites-modernes-et-rythmes-senegalais_1979122.html"
+        }
+      ],
+      "sources": [
+        "https://music.apple.com/sn/album/next-level/6847132955",
+        "https://www.shazam.com/album/6847132955/next-level",
+        "https://www.shazam.com/artist/sidy-diop/1511669437",
+        "https://www.musicinafrica.net/node/31915",
+        "https://africa24tv.com/linvite-du-journal-sidy-diop-chanteur-compositeur-senegal-jai-appris-a-etre-un-leader-a-travers-la-musique/",
+        "https://senego.com/sidy-diop-devoile-wayadi-love-un-single-melant-sonorites-modernes-et-rythmes-senegalais_1979122.html",
+        "https://kawtef.com/thiekete-boy-le-nouveau-single-de-sidy-diop_162811.html"
+      ]
+    },
+    {
+      "id": "mb:1ad83e0d-7d6e-4c50-9ef9-0bfe8f290e1d",
+      "mbid": "1ad83e0d-7d6e-4c50-9ef9-0bfe8f290e1d",
+      "artist": "Doctor YUSUF safi",
+      "title": "Surréalisme Beldi",
+      "release_date": "2026-12-26",
+      "country": "MAR",
+      "place_genre": "Morocco · experimental trap",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/1kvDIeyEf2YxyqnySZQbO7",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731be8c8775d7fbb132506a631",
+      "description": "Doctor Yusuf Safi is Youssef Safi, a Moroccan producer, sound engineer and performer born in El Youssoufia in 1990. By his own account he works between Casablanca, São Paulo and London and runs an independent label, Omerta Music Research. He places his music among hip-hop, drill and dark trap, mixing lyrics in Darija, Moroccan Arabic, with American and Latin influences.\n\nSurréalisme Beldi is a long set: 22 tracks in about 66 minutes, with titles that hop between Arabic, French, English and Spanish. \"Beldi\" means local or homegrown, the opposite of \"roumi\", or foreign, so the title suggests something like home-grown surrealism. Safi's label describes it as a head-on collision between Casablanca speech and avant-garde sound, with samples of qasida rearranged by algorithm. The qasida is the main poetic form of malhun, a Moroccan sung tradition rooted in craftsmen's guilds.\n\nIndependent coverage is missing, so much of the story remains a mystery. Deezer dates the album to 26 December 2025, although the label's page says 2026.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Projects page on Omerta Music Research, the artist's label",
+          "url": "https://www.omertamusicresearch.com/projects"
+        },
+        {
+          "title": "Youssef Safi's biography on the label site",
+          "url": "https://www.omertamusicresearch.com/bio"
+        },
+        {
+          "title": "Malhun, the sung poetry tradition, on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Malhun"
+        }
+      ],
+      "sources": [
+        "https://www.omertamusicresearch.com/projects",
+        "https://www.omertamusicresearch.com/bio",
+        "https://api.deezer.com/album/881514142",
+        "https://api.deezer.com/artist/361750412/albums?limit=100",
+        "https://en.wikipedia.org/wiki/Malhun",
+        "https://mlt.proz.com/kudoz/arabic-to-english/tourism-travel/6620935-beldi.html"
+      ]
+    },
+    {
+      "id": "mb:1276ec05-2ba9-4d9e-9d1a-2d6558dd97d3",
+      "mbid": "1276ec05-2ba9-4d9e-9d1a-2d6558dd97d3",
+      "artist": "Penza Penza",
+      "title": "Reptilians Doo Shake",
+      "release_date": "2026-12-30",
+      "country": "EST",
+      "place_genre": "Estonia · psychedelic funk",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/6bWP13jPLzjAMKfEQaIJ0O",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736f768d422b31cf0a3ee2ad10",
+      "description": "Penza Penza is a project led by Misha Panfilov, a composer, producer and multi-instrumentalist from Tallinn, Estonia. Panfilov is also a keen record digger, whose YouTube channel Funked Up East has shared funk from the Soviet Union and Eastern Bloc. Earlier Penza Penza records started from raw funk and took in fuzzy garage rock, psychedelia and surf guitar.\n\nReptilians Doo Shake, recorded in May 2026 and released by Detroit's Funk Night Records, turns towards the dance floor. Synthesisers move to the front, with pulsing sequences and springy bass lines under danceable rhythms. The Quietus also hears acid psychedelia and the kind of steady repetition associated with krautrock, the experimental music of 1970s West Germany.\n\nThere are six tracks in about half an hour, with titles such as Bring Out Da Gators, Gunk and Lizardinia that suggest the sense of humour has survived the change of equipment. The longest, Gunk, runs to nearly eight minutes.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Reptilians Doo Shake on Bandcamp",
+          "url": "https://mpsc.bandcamp.com/album/reptilians-doo-shake"
+        },
+        {
+          "title": "The Quietus: best Central and Eastern European music of 2026",
+          "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/"
+        },
+        {
+          "title": "Misha Panfilov on collecting Soviet funk, in Müürileht",
+          "url": "https://www.muurileht.ee/discovering-the-funky-side-of-the-iron-curtain/"
+        },
+        {
+          "title": "Aquarium Drunkard on the earlier album Electricolorized",
+          "url": "https://aquariumdrunkard.com/2024/01/30/penza-penza-electricolorized/"
+        }
+      ],
+      "sources": [
+        "https://mpsc.bandcamp.com/album/reptilians-doo-shake",
+        "https://mpsc.bandcamp.com/",
+        "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+        "https://www.muurileht.ee/discovering-the-funky-side-of-the-iron-curtain/",
+        "https://aquariumdrunkard.com/2024/01/30/penza-penza-electricolorized/",
+        "https://thefirenote.com/reviews/penza-penza-alto-e-primitivo-album-review/"
+      ]
+    },
+    {
+      "id": "mb:6de2d87f-0801-4f5d-b0dc-4c5bbba64036",
+      "mbid": "6de2d87f-0801-4f5d-b0dc-4c5bbba64036",
+      "artist": "MOKSH The Band",
+      "title": "WAQT KE NAAM",
+      "release_date": "2027-01-01",
+      "country": "IND",
+      "place_genre": "India · folk rock and metal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/6WMnKGZqyK3SshQBgfpXUY",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d20525f43c8ac77c440784c0",
+      "description": "MOKSH The Band come from Shimla, the hill capital of Himachal Pradesh in the Indian Himalayas, and call themselves the state's first rock band. Guitarist Ashish Wilson founded the group in 2006, while its members were still at school, and it regrouped with a new line-up in 2013. Today that means Wilson, singer Sakshi Sharma, bassist and lyricist Raj Bhatia and drummer Nishant Bretu. The name comes from moksha, the Indian idea of release from the cycle of rebirth.\n\nWaqt Ke Naam, roughly \"in the name of time\", has nine songs running to about 37 minutes. The band say it deals with time, longing, faith and karma. Detailed accounts of how it sounds are hard to find, but their earlier record offers clues.\n\nThat album, Tatva (2018), recast traditional Indian material, including the Shiva Tandava Stotram, a Sanskrit hymn to Shiva, in a style the band call \"Vedic metal\", after the Vedas, Hinduism's oldest scriptures. Don't assume relentless heaviness: a Belgian reviewer found it gentle and atmospheric, closer to rock blended with Indian folk than to metal, with the female lead vocal at its centre and guitar solos that gave the singing room.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "MOKSH The Band's official site",
+          "url": "https://www.mokshtheband.in"
+        },
+        {
+          "title": "Waqt Ke Naam on Bandcamp",
+          "url": "https://mokshtheband.bandcamp.com/album/waqt-ke-naam"
+        },
+        {
+          "title": "Review of the earlier album Tatva on Musika (Dutch)",
+          "url": "https://www.musika.be/2020/08/28/moksh-tatva/"
+        }
+      ],
+      "sources": [
+        "https://www.mokshtheband.in",
+        "https://www.reverbnation.com/mokshthebandshimla",
+        "https://mokshtheband.bandcamp.com/album/waqt-ke-naam",
+        "https://mokshtheband.bandcamp.com/album/tatva",
+        "https://www.musika.be/2020/08/28/moksh-tatva/"
+      ]
+    },
+    {
+      "id": "apple:6846112276",
+      "mbid": null,
+      "artist": "AratheJay",
+      "title": "CHRISTO DISCO (Deluxe)",
+      "release_date": "2026-12-18",
+      "country": "GHA",
+      "place_genre": "Ghana · faith-driven Afrobeats",
+      "source": "apple",
+      "source_url": "https://music.apple.com/gh/album/christo-disco-deluxe/6846112276",
+      "spotify_url": "https://open.spotify.com/album/0G4FTW0V8k9HQDR5F17ViV",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273764a3571bb94a7048e2b516e",
+      "description": "AratheJay, born Samuel Ofei Ankrah Badu, is a Ghanaian singer, rapper and songwriter who spent much of his youth in Kenya, where he learned Swahili. His other name, Nimo Constantine, nods both to Koo Nimo, a revered figure in highlife, Ghana's long-running guitar-and-dance-band tradition, and to the Roman emperor Constantine. The first stands for his musical roots, the second for his spiritual side.\n\nChristo Disco puts those two sides on a dance floor. He has described the idea as taking God to the clubs, reaching people outside church walls through an account of his own journey to Christ. It began as a six-song EP in July 2026. December's deluxe edition stretches it to ten, still only about half an hour.\n\nThe songs, largely praise and reflection, draw on Afropop, dancehall, hip-hop and R&B. The original set pairs warm electric piano and plucked guitar with crisp percussion, while his unhurried voice moves between Twi and English. Kojo Blak guests on \"ROVER\", and Kelvin Black and Xlimkid join \"Abɔnefoɔ\", which carries a warning about betrayal. \"Favour\" tells of being rescued from trouble.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "AratheJay interview in The NATIVE",
+          "url": "https://thenativemag.com/arathejay-wants-to-find-god/"
+        },
+        {
+          "title": "AratheJay on taking God to the clubs, GhanaWeb",
+          "url": "https://www.ghanaweb.com/GhanaHomePage/entertainment/The-Christo-Disco-EP-is-intended-to-take-God-to-the-clubs-AratheJay-2053242"
+        },
+        {
+          "title": "Live review from Cape Coast, Eastern Child",
+          "url": "https://oureasternchild.com/christo-in-the-disco-a-nimo-live-review/"
+        },
+        {
+          "title": "AratheJay joins Apple Music Up Next, Music In Africa",
+          "url": "https://www.musicinafrica.net/node/343471"
+        }
+      ],
+      "sources": [
+        "https://thenativemag.com/arathejay-wants-to-find-god/",
+        "https://music.apple.com/gh/album/christo-disco-deluxe/6846112276",
+        "https://www.ghanaweb.com/GhanaHomePage/entertainment/The-Christo-Disco-EP-is-intended-to-take-God-to-the-clubs-AratheJay-2053242",
+        "https://www2.trendyhiphop.com/albums/arathejay-christo-disco-album/",
+        "https://www.musicinafrica.net/node/343471",
+        "https://afroyard.net/arathejay-christo-disco-deluxe/",
+        "https://oureasternchild.com/christo-in-the-disco-a-nimo-live-review/"
+      ]
+    },
+    {
+      "id": "mb:0a366c97-5391-4b33-92d0-c16bf8193fe1",
+      "mbid": "0a366c97-5391-4b33-92d0-c16bf8193fe1",
+      "artist": "Los Piojos",
+      "title": "Ritual infinito (En Vivo)",
+      "release_date": "2026-12-31",
+      "country": "ARG",
+      "place_genre": "Argentina · barrio-bred rock",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/36kVTfogQAfZlXjBh1MOnH",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27330df769f0e46e11ec4860b75",
+      "description": "Los Piojos (\"The Lice\") began in the late 1980s as teenagers in El Palomar, in the western suburbs of Buenos Aires, playing Rolling Stones covers. They grew into one of the big Argentine rock bands of the 1990s by letting local music in: candombe, the drum-driven rhythm of the River Plate, murga, the street music of carnival, and touches of tango. They stopped in 2009, then reunited in December 2024 for a run of huge shows.\n\nRitual infinito (\"Endless Ritual\") is the first instalment of live recordings from that return, taken from concerts in La Plata and Buenos Aires, including River Plate's football stadium. The title nods to Ritual, their live album of 1999. Expect some twenty songs led by Andrés Ciro Martínez's voice and harmonica, with electric guitars, bass, drums and hand percussion, and a crowd spanning generations.\n\nThe record also has a poignant side. Founding drummer Dani Buira, who was central to bringing candombe and murga into the band's sound and played at the reunion, died in March 2026.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Los Piojos on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Los_Piojos"
+        },
+        {
+          "title": "The band's early years, Rolling Stone Argentina (Spanish)",
+          "url": "https://es.rollingstone.com/arg-el-inicio-de-los-piojos-la-formacion-los-cambios-las-internas-y-las-primeras-grabaciones"
+        },
+        {
+          "title": "Review of the 2025 River Plate show in La Nación (Spanish)",
+          "url": "https://www.lanacion.com.ar/espectaculos/musica/los-piojos-en-river-16-anos-despues-la-banda-se-vuelve-a-despedir-en-el-monumental-nid21062025/"
+        },
+        {
+          "title": "About the live album, Crónica (Spanish)",
+          "url": "https://www.cronica.com.ar/elcanaldelamusica/lanzamientos/los-piojos-reciben-el-ano-nuevo-con-ritual-infinito-su-nuevo-album-en-vivo/"
+        }
+      ],
+      "sources": [
+        "https://es.rollingstone.com/arg-los-piojos-lanzan-un-disco-en-vivo/",
+        "https://www.cronica.com.ar/elcanaldelamusica/lanzamientos/los-piojos-reciben-el-ano-nuevo-con-ritual-infinito-su-nuevo-album-en-vivo/",
+        "https://www.ambito.com/espectaculos/a-dos-anos-del-reencuentro-los-piojos-anunciaron-el-lanzamiento-un-disco-vivo-n6358175",
+        "https://en.wikipedia.org/wiki/Los_Piojos",
+        "https://es.rollingstone.com/arg-el-inicio-de-los-piojos-la-formacion-los-cambios-las-internas-y-las-primeras-grabaciones",
+        "https://www.lanacion.com.ar/espectaculos/musica/los-piojos-en-river-16-anos-despues-la-banda-se-vuelve-a-despedir-en-el-monumental-nid21062025/",
+        "https://www.lacapital.com.ar/zoom/los-piojos-luto-dani-buira-murio-y-la-banda-perdio-uno-sus-fundadores-n10250383.html"
+      ]
+    },
+    {
+      "id": "mb:49f02e8b-707b-4141-a13c-66d70e5a9fc6",
+      "mbid": "49f02e8b-707b-4141-a13c-66d70e5a9fc6",
+      "artist": "Gareth.T",
+      "title": "03",
+      "release_date": "2026-12-30",
+      "country": "HKG",
+      "place_genre": "Hong Kong · R&B pop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/5EToK7CNxl5CayNsJeU0fe",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c9c2f473d759f9ee86b5eb02",
+      "description": "Gareth.T (湯令山) is a singer-songwriter and producer from Hong Kong who started piano at three, began making beats on GarageBand at secondary school and went on to study at Berklee College of Music in Boston. His songs draw on R&B, soul, pop and hip-hop, and he has also produced for other artists, including Keung To of the boy band Mirror.\n\nHe made his name singing in English and then Cantonese, the everyday language of Hong Kong and of its home-grown Cantopop. 03 turns to Mandarin, the main language of the wider Chinese-language pop market. It arrived on 30 December 2026, his birthday, with 13 tracks, some already familiar as singles.\n\nAmong them is 心动一半 (roughly \"half in love\"), a light, upbeat song about the stage where attraction hasn't yet been named and committing still feels risky, with words by the veteran lyricist Yi Jiayang. Another is a duet with the rapper SKAI ISYOURGOD, on which Gareth.T sings the choruses and his guest raps. I found no reviews of the album as a whole, or any explanation of its title.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Gareth.T on Wikipedia (Chinese)",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B9%AF%E4%BB%A4%E5%B1%B1"
+        },
+        {
+          "title": "Interview in View of the Arts",
+          "url": "https://viewofthearts.com/2025/10/31/gareth-t-on-his-journey-as-the-prince-of-sadness-exclusive-interview/"
+        },
+        {
+          "title": "Profile in Tatler Asia (2021)",
+          "url": "https://www.tatlerasia.com/lifestyle/entertainment/gareth-tong-hong-kong-music-producer"
+        }
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%B9%AF%E4%BB%A4%E5%B1%B1",
+        "https://viewofthearts.com/2025/10/31/gareth-t-on-his-journey-as-the-prince-of-sadness-exclusive-interview/",
+        "https://www.tatlerasia.com/lifestyle/entertainment/gareth-tong-hong-kong-music-producer",
+        "https://www.bilibili.com/video/BV13W1tz8E5Y/",
+        "https://wavezinehk.com/2025/10/25/gareth-t/",
+        "https://music.apple.com/tw/artist/gareth-t/1330022393",
+        "https://open.spotify.com/artist/6R57JlNKlnNrYaji0vw8xx"
+      ]
+    },
+    {
+      "id": "mb:88051a2e-5c38-4059-8bdd-5a7e7db32126",
+      "mbid": "88051a2e-5c38-4059-8bdd-5a7e7db32126",
+      "artist": "Perihelion Ship",
+      "title": "Beneath The Steel Sky",
+      "release_date": "2026-12-28",
+      "country": "FIN",
+      "place_genre": "Finland · progressive death metal",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/2wB2vAbXdVuTvkmanqzhpg",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273827ee17d3e4907661dcd0db0",
+      "description": "Perihelion Ship are an independent Finnish four-piece who join 1970s-style progressive rock, with its long, shifting compositions, to the weight and growled vocals of death metal. Their sound leans on Hammond organ and Mellotron, an early keyboard that plays recorded tape, set against heavy guitar riffs.\n\nBeneath the Steel Sky is their third full-length album. According to the Metal Archives database, it is based on Beneath a Steel Sky, a 1994 British point-and-click adventure game. The game is a cyberpunk story, drawn partly by Watchmen artist Dave Gibbons, about a man raised in the Australian outback who is taken to a computer-controlled city. The band's own introduction conjures a poisoned sky, a deadly desert and amber-lit cities.\n\nAndreas Hammer sings, plays guitar, writes the lyrics and mixed the record, joined by Pirkka Maksimainen on keyboards, Mikael Aalto on bass and Jari-Markus Kohijoki on drums. This time synthesisers with an 1980s flavour join the older keyboards. A review at No Clean Singing hears heavier guitars, fuller drums, stronger growls and more confident clean singing. The seven tracks mostly run long, ending with the 16-minute The Crowning Pandemonium.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Career overview and album review at No Clean Singing",
+          "url": "https://www.nocleansinging.com/2026/12/31/the-synn-report-part-202-perihelion-ship/"
+        },
+        {
+          "title": "Beneath The Steel Sky on the band's Bandcamp",
+          "url": "https://perihelionship.bandcamp.com/album/beneath-the-steel-sky"
+        },
+        {
+          "title": "2017 interview with the band at Progarchy",
+          "url": "https://progarchy.com/2017/11/02/interview-perihelion-ship/"
+        },
+        {
+          "title": "The game Beneath a Steel Sky on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky"
+        }
+      ],
+      "sources": [
+        "https://perihelionship.bandcamp.com/album/beneath-the-steel-sky",
+        "https://www.nocleansinging.com/2026/12/31/the-synn-report-part-202-perihelion-ship/",
+        "https://www.metal-archives.com/albums/Perihelion_Ship/Beneath_the_Steel_Sky/1503377",
+        "https://progarchy.com/2017/11/02/interview-perihelion-ship/",
+        "https://wonderboxmetal.com/2017/10/03/perihelion-ship-to-paint-a-bird-of-fire-review",
+        "https://en.wikipedia.org/wiki/Beneath_a_Steel_Sky"
+      ]
+    },
+    {
+      "id": "mb:b21a24e4-4d22-4ca8-912d-f386b76c4562",
+      "mbid": "b21a24e4-4d22-4ca8-912d-f386b76c4562",
+      "artist": "康姆士",
+      "title": "再見桃花源",
+      "release_date": "2027-01-01",
+      "country": "TWN",
+      "place_genre": "Taiwan · indie rock",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/0grnr73OBKIAfaqGd90rxX",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734c6df2f18a05b21844eb7edc",
+      "description": "康姆士 (COM'Z, short for Crazy On Music' Zone) are a four-piece band formed in Kaohsiung, southern Taiwan, in 2009. Singer Li Yongzhu was born in Myanmar and grew up in Taiwan, and has a grainy, metallic voice with a distinctive accent. With Li are bassist Sun Yinghao, guitarist and keyboard player Weng Junteng and drummer Zhang Shixiang. The band reached a wider audience in 2020 on the Chinese television contest The Big Band.\n\nTheir early music mixed funk, punk, disco and reggae into something built for moving to, while later descriptions place them between alternative pop and indie rock, with direct lyrics and catchy tunes.\n\n再見桃花源 means \"Goodbye, Peach Blossom Spring\". The phrase points to a fifth-century Chinese fable by the poet Tao Yuanming, in which a fisherman stumbles on a hidden, peaceful village and can never find it again. It remains a byword for an unreachable paradise. The band also toured under the Peach Blossom Spring name in 2026. The album runs to about an hour, though detailed accounts of its themes and sound are so far hard to find.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Profile of COM'Z on StreetVoice (Chinese)",
+          "url": "https://dashi.streetvoice.cn/article/%E5%BA%B7%E5%A7%86%E5%A3%AB%E9%82%A3%E9%87%91%E5%B1%9E%E8%88%AC%E7%9A%84%E5%97%93%E9%9F%B3%E5%96%A7%E5%93%97%E4%BA%86%E4%B8%96%E7%95%8C/"
+        },
+        {
+          "title": "2024 tour interview on Tencent News (Chinese)",
+          "url": "https://news.qq.com/rain/a/20240209A05KNQ00"
+        },
+        {
+          "title": "Blow music magazine on the band's 2016 return (Chinese)",
+          "url": "https://blow.streetvoice.com/22950/"
+        }
+      ],
+      "sources": [
+        "https://dashi.streetvoice.cn/article/%E5%BA%B7%E5%A7%86%E5%A3%AB%E9%82%A3%E9%87%91%E5%B1%9E%E8%88%AC%E7%9A%84%E5%97%93%E9%9F%B3%E5%96%A7%E5%93%97%E4%BA%86%E4%B8%96%E7%95%8C/",
+        "https://blow.streetvoice.com/22950/",
+        "https://www.163.com/dy/article/IMG8HJ0305148HD5.html",
+        "https://news.qq.com/rain/a/20240209A05KNQ00",
+        "https://music.apple.com/cn/album/%E5%86%8D%E8%A6%8B%E6%A1%83%E8%8A%B1%E6%BA%90/6851953230",
+        "https://www.sohu.com/a/991529576_122094388"
+      ]
+    },
+    {
+      "id": "apple:6851912584",
+      "mbid": null,
+      "artist": "YJICK",
+      "title": "nouvelmuzik",
+      "release_date": "2026-12-28",
+      "country": "CIV",
+      "place_genre": "Côte d'Ivoire · rap",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ci/album/nouvelmuzik/6851912584",
+      "spotify_url": "https://open.spotify.com/album/2rRIOad45RGN3J8f7qO75M",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735b80d3a5f759aecdb3e3777d",
+      "description": "YJICK is a rapper and songwriter from Abidjan, Côte d'Ivoire's largest city. A profile from the French venue Le Sucre describes an independent artist who handles the recordings personally, from laying down vocals to the final mix. It also points to the influence of coupé-décalé, the dance music movement born in Abidjan, and of the city's wider urban sounds.\n\nnouvelmuzik, which looks like a respelling of the French for \"new music\", arrived at the end of December 2026. It followed two warm-up releases with titles that pointed towards it: beforenouvelmuzik in June, and n8, en attendant nouvelmuzik (\"while waiting for nouvelmuzik\") in November.\n\nThe album moves briskly, with 15 tracks in about 34 minutes and most of them lasting two to three minutes. Titles mix English and French, from \"bori minds\" and \"get right\" to \"météo\" (weather) and \"en béton\" (in concrete). There are two interludes, and guest appearances from biggodzi* and KRM. I found no reviews or interviews about the record, so its themes and the story behind it remain open questions.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "YJICK profile at Le Sucre (French)",
+          "url": "https://le-sucre.eu/artists/yjick/"
+        }
+      ],
+      "sources": [
+        "https://le-sucre.eu/artists/yjick/",
+        "https://www.deezer.com/fr/album/1177433991",
+        "https://music.apple.com/ci/album/nouvelmuzik/6851912584",
+        "https://music.apple.com/ci/album/beforenouvelmuzik/6776593790"
+      ]
+    },
+    {
+      "id": "mb:7b6d5107-dff1-41a7-ba80-a3da3edc512e",
+      "mbid": "7b6d5107-dff1-41a7-ba80-a3da3edc512e",
+      "artist": "Leoniden",
+      "title": "If You Say Forever One More Time, I'll Remind You That We Die",
+      "release_date": "2027-01-01",
+      "country": "DEU",
+      "place_genre": "Germany · indie rock",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/4QbCCXywFerRC0Gae7HnUD",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734f69cb3632739288c00a6271",
+      "description": "Leoniden are a five-piece from Kiel, a port city on Germany's Baltic coast. They began around 2005 as a school band, and singer Jakob Amr moved to Kiel to join about ten years later. Known above all for energetic live shows, they release records on their own label, Two Peace Signs, and have taken their English-language songs to the top of the German charts.\n\nTheir fifth album looks back from the members' mid-thirties at childhood summers, fading youth and the fact that nothing lasts. It began to take shape in January 2026, when the band packed their equipment into a Danish holiday house for eleven days with longtime producer Magnus Wichmann, and work continued in their Kiel rehearsal room.\n\nThe sound is danceable indie rock with big hooks, drawing on pop, disco and electronic music, so even the wistful subjects come with an upbeat push. It is also more varied than its predecessor: sixteen short tracks in under 40 minutes, including an opening of fairytale-like strings that gives way to electronic pop-rock, and interludes designed to hold a mood.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Leoniden on Wikipedia (German)",
+          "url": "https://de.wikipedia.org/wiki/Leoniden_(Band)"
+        },
+        {
+          "title": "Interview about the album in MusikBlog (German)",
+          "url": "https://www.musikblog.de/2026/12/das-sorgt-natuerlich-auch-fuer-reibungsmomente-leoniden-im-interview/"
+        },
+        {
+          "title": "Feature on the band and album in Tagesspiegel (German)",
+          "url": "https://www.tagesspiegel.de/gesellschaft/dpa-neues-album-die-leoniden-feiern-den-abschied-von-der-jugend-16465693.html"
+        },
+        {
+          "title": "Album review at Sounds & Books (German)",
+          "url": "https://www.soundsandbooks.com/leoniden-if-you-say-forever-one-more-time-ill-remind-you-that-we-die/"
+        }
+      ],
+      "sources": [
+        "https://de.wikipedia.org/wiki/Leoniden_(Band)",
+        "https://www.tagesspiegel.de/gesellschaft/dpa-neues-album-die-leoniden-feiern-den-abschied-von-der-jugend-16465693.html",
+        "https://www.musikblog.de/2026/12/das-sorgt-natuerlich-auch-fuer-reibungsmomente-leoniden-im-interview/",
+        "https://www.soundsandbooks.com/leoniden-if-you-say-forever-one-more-time-ill-remind-you-that-we-die/",
+        "https://paranoyd-magazin.de/news/leoniden-neues-album-2027/",
+        "https://gsmglobalnews.com/article/d20270101-sub16985-leonidenforever1.html"
+      ]
+    },
+    {
+      "id": "apple:6844936846",
+      "mbid": null,
+      "artist": "Ywaya Tajiri",
+      "title": "Wingu La Mapenzi (Deluxe)",
+      "release_date": "2026-12-10",
+      "country": "KEN",
+      "place_genre": "Kenya · Afro-pop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ke/album/wingu-la-mapenzi-deluxe/6844936846",
+      "spotify_url": "https://open.spotify.com/album/36BmoHIKbqaisF36z4ZbzS",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273182de59f180046751a509ee5",
+      "description": "Ywaya Tajiri is a singer, songwriter and multi-instrumentalist from Nairobi who started out in spoken word. He is best known as half of Watendawili, a duo with Israel Onyach that mixes R&B, soul and Afrobeat with Luo rhythms from western Kenya. He has also co-written songs for other Kenyan acts and coaches young musicians in singing and lyric writing.\n\nWingu La Mapenzi, Swahili for \"cloud of love\", began as his first solo EP, six songs about the joys and the darker complications of romance. This deluxe edition, out a few weeks later, runs to eight tracks and about 27 minutes, adding Mapenzi Maradhi and Kong'o na Nyasore.\n\nA good way in is Chai ya Saa Kumi, named after four o'clock tea (Swahili counts the hours from dawn, so saa kumi, \"hour ten\", is 4pm). It is a mellow, mid-tempo song with lightly handled production and touches of R&B, in which someone who has been hurt before cautiously opens up to new love, patiently enough to think about introducing a partner to family.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Review of the song Chai ya Saa Kumi on K24 Digital",
+          "url": "https://k24.digital/entertainment/a-tale-of-healing-and-love-watendawilis-ywaya-tajiri-serves-chai-ya-saa-kumi"
+        },
+        {
+          "title": "Feature on his duo Watendawili in Tangaza Magazine",
+          "url": "https://tangazamagazine.com/features/2024/9/12/watendawili-the-power-of-trying-again"
+        },
+        {
+          "title": "News of his Apple Music Up Next selection on Kenya Today",
+          "url": "https://kenya-today.com/report-apple-music-selects-nairobis-ywaya-tajiri-for-east-africa-up-next-programme-23457/"
+        },
+        {
+          "title": "Watendawili profile on Music In Africa",
+          "url": "https://musicinafrica.net/directory/watendawili/"
+        }
+      ],
+      "sources": [
+        "https://k24.digital/entertainment/a-tale-of-healing-and-love-watendawilis-ywaya-tajiri-serves-chai-ya-saa-kumi",
+        "https://tangazamagazine.com/features/2024/9/12/watendawili-the-power-of-trying-again",
+        "https://blackhotfirenetwork.com/apple-music-spotlights-kenyas-ywaya-tajiri-as-east-africas-newest-up-next-artist/",
+        "https://kenya-today.com/report-apple-music-selects-nairobis-ywaya-tajiri-for-east-africa-up-next-programme-23457/",
+        "https://musicinafrica.net/directory/watendawili/",
+        "https://afroyard.net/albums/ywaya-tajiri-wingu-la-mapenzi-deluxe/",
+        "https://music.apple.com/ke/album/wingu-la-mapenzi-deluxe/6844936846"
+      ]
+    },
+    {
+      "id": "mb:d27e3fce-6f94-4c05-8bf4-dfb92db43b52",
+      "mbid": "d27e3fce-6f94-4c05-8bf4-dfb92db43b52",
+      "artist": "Owls Woods Graves",
+      "title": "Swampthrone",
+      "release_date": "2027-01-01",
+      "country": "POL",
+      "place_genre": "Poland · blackened punk",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/2ovoM5ChQ6mQjxFp83zjZ6",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273464384150cabfd92db698fdb",
+      "description": "Owls Woods Graves began in Kraków as a side idea between The Fall (vocals) and guitarist E.V.T., who were playing together in the black metal band Medico Peste. The name more or less sums up the brief. Their music joins black metal, the harsh and occult-minded extreme style, to the blunter drive of hardcore punk, drawing on Darkthrone as well as Discharge and the Misfits.\n\nSwampthrone is their fourth album and their second as a four-piece. Its stories involve suburban arson, devil pacts in haunted woods, hikers who go missing, and Slavic spirits meeting the loa of Haitian Vodou. Expect raw shouted vocals, chanted backing, circling riffs and plenty of d-beat, punk's relentless galloping drum pattern, with bursts of black metal blast beats. Scars of Ezuli adds a touch of psychobilly, while Błoto (\"mud\"), the longest track, is the only one sung in Polish and leans towards heavy metal.\n\nThe label is unusual too. Asmodev is a Polish video game studio, and these songs are also due to appear, with and without vocals, in Wolf Moon, an instalment of its Priest Simulator series.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Interview with The Fall at No Clean Singing",
+          "url": "https://www.nocleansinging.com/2026/04/21/the-goat-tavern-interviews-the-fall-owls-woods-graves/"
+        },
+        {
+          "title": "Review of Swampthrone at MetalTalk",
+          "url": "https://www.metaltalk.net/owls-woods-graves-deliver-a-ferocious-brew-of-blackened-punk-and-occult-folklore-on-swampthrone.php"
+        },
+        {
+          "title": "Swampthrone on Bandcamp",
+          "url": "https://asmodev.bandcamp.com/album/swampthrone"
+        },
+        {
+          "title": "Review of Swampthrone at Hotel Hobbies",
+          "url": "https://www.hotelhobbies.com/post/album-review-owls-woods-graves-swampthrone"
+        }
+      ],
+      "sources": [
+        "https://www.nocleansinging.com/2026/04/21/the-goat-tavern-interviews-the-fall-owls-woods-graves/",
+        "https://www.nocleansinging.com/tag/owls-woods-graves/",
+        "https://www.metaltalk.net/owls-woods-graves-deliver-a-ferocious-brew-of-blackened-punk-and-occult-folklore-on-swampthrone.php",
+        "https://www.hotelhobbies.com/post/album-review-owls-woods-graves-swampthrone",
+        "https://asmodev.bandcamp.com/album/swampthrone"
+      ]
+    },
+    {
+      "id": "mb:b1c106f5-b5a7-4cae-a646-fcceca3c6cbc",
+      "mbid": "b1c106f5-b5a7-4cae-a646-fcceca3c6cbc",
+      "artist": "Samy Deluxe & DJ Desue",
+      "title": "D&D",
+      "release_date": "2027-01-01",
+      "country": "DEU",
+      "place_genre": "Germany · German-language hip-hop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/52Eg7LIyv30c3hL9U8o7DO",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273421c1ffb9ba3117569a38c9d",
+      "description": "Samy Deluxe is a rapper and producer from Hamburg who rhymes in German and has been a big name there since around 2000, first with the trio Dynamite Deluxe and then on his own. His Sudanese father left when he was two, and he grew up with his mother's family. Although German is his language, he has cited American rappers as his inspiration. DJ Desue is a Berlin DJ and beat maker, also of Sudanese heritage, who was playing club sets at 14 and has since produced for many German rappers.\n\nThe two first worked together about 25 years ago. D&D, named for their partnership, is counted as Samy's tenth solo album, although Desue shares the billing and produced all of it. It runs to 18 tracks and just over an hour, with guests including JuJu Rogers and MADEE.\n\nIts central subject is rap as a craft and the fun of raising the bar. Around that, D&D Memories looks back, Ohne Heimat / Mitbürger turns to social commentary and Na mein Großer is more personal. The first single, Toast, arrived in October 2026 with a 360-degree video.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Samy Deluxe on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Samy_Deluxe"
+        },
+        {
+          "title": "New music round-up with D&D in Schwäbische Post (German)",
+          "url": "http://www.schwaebische-post.de/welt/panorama/mit-samy-deluxe-ins-neue-jahr-das-sind-die-musik-highlights-der-woche-zr-94661083.html"
+        },
+        {
+          "title": "The run-up to D&D on WIDONTPLAY (German)",
+          "url": "https://www.widontplay.com/2026/12/samy-deluxe-dj-desue-russisch-tourette-onetakewonder.html"
+        },
+        {
+          "title": "Samy Deluxe's official site (German)",
+          "url": "https://www.samy-deluxe.de/"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Samy_Deluxe",
+        "https://dewiki.de/Lexikon/DJ_Desue",
+        "http://www.schwaebische-post.de/welt/panorama/mit-samy-deluxe-ins-neue-jahr-das-sind-die-musik-highlights-der-woche-zr-94661083.html",
+        "https://www.widontplay.com/2026/12/samy-deluxe-dj-desue-russisch-tourette-onetakewonder.html",
+        "https://blackbeats.fm/news/samy-deluxe-mega-comeback-10-album-angekuendigt-cd9f4c0e",
+        "https://dervinylist.com/2026/10/15/samy-deluxe-dd/",
+        "https://music.apple.com/de/album/d-d/6835552950?l=en-GB"
+      ]
+    },
+    {
+      "id": "apple:6838315858",
+      "mbid": null,
+      "artist": "Lilmaina",
+      "title": "Genge Rockstar",
+      "release_date": "2026-11-27",
+      "country": "KEN",
+      "place_genre": "Kenya · genge hip-hop",
+      "source": "apple",
+      "source_url": "https://music.apple.com/ke/album/genge-rockstar/6838315858",
+      "spotify_url": "https://open.spotify.com/album/1zcXtE03cnm9jyIyC2niF9",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738e2f6a2d227820cb44102593",
+      "description": "Lil Maina, born Jeremy Maina in Nairobi, was making comic online skits long before he was known for music. In 2022, aged 18, he had a hit with Kishash, a song he has described as starting out as a joke, rapped in Sheng, the city's Swahili and English-based street slang.\n\nGenge Rockstar, his third album, looks back to the Kenyan urban music he grew up around. Genge is Nairobi hip-hop with a dancehall influence and a conversational delivery, often telling stories of street life; the name is Sheng for a crowd. Alongside its cousin kapuka, it was a major part of early-2000s youth culture.\n\nHis aim is to revive that feeling without copying it, so older listeners catch echoes of their youth while younger ones hear something new. He raps and also sings, sometimes stacking many layers of his own voice. Tetemesha, the opener, takes lyrical cues from Bamba by K-Rupt and E-Sir, two names from that era. Guests across the 12 tracks include Collo, Boutross, Ajay and BOKE.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Feature on Genge Rockstar in OkayAfrica",
+          "url": "https://www.okayafrica.com/on-genge-rockstar-lil-maina-enters-his-avatar-state/1442389"
+        },
+        {
+          "title": "Lil Maina on reviving genge and kapuka, Rolling Stone Africa",
+          "url": "https://rollingstoneafrica.com/?p=9154"
+        },
+        {
+          "title": "Early profile of Lil Maina in OkayAfrica (2022)",
+          "url": "https://www.okayafrica.com/lil-maina-kenya-kishash-interview"
+        },
+        {
+          "title": "Genge music on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Genge"
+        }
+      ],
+      "sources": [
+        "https://www.okayafrica.com/on-genge-rockstar-lil-maina-enters-his-avatar-state/1442389",
+        "https://rollingstoneafrica.com/?p=9154",
+        "https://www.okayafrica.com/lil-maina-kenya-kishash-interview",
+        "https://kazimagazine.com/news/lil-maina-genge-rockstar",
+        "https://en.wikipedia.org/wiki/Genge"
+      ]
+    },
+    {
+      "id": "mb:963b3704-f832-4682-b847-6d4b55293f20",
+      "mbid": "963b3704-f832-4682-b847-6d4b55293f20",
+      "artist": "Aleyna Fox",
+      "title": "drama queen",
+      "release_date": "2027-01-01",
+      "country": "TUR",
+      "place_genre": "Turkey · pop",
+      "source": "listenbrainz",
+      "source_url": null,
+      "spotify_url": "https://open.spotify.com/album/2NGymVDqLF8oIMUrerLRHR",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739279475924466a2e2e08dd40",
+      "description": "Aleyna Fox is something of a mystery: an independent singer-songwriter and remixer for whom I found no interviews or reviews. The artist's YouTube channel points to Bayburt, a small city in north-eastern Turkey, while other profiles describe Fox as Azerbaijani or Azerbaijani-Turkish. One traces the start of Fox's online posting to June 2024, and mentions remixes involving the American rapper CupcakKe and Jiafei. Both are favourites of FlopTok, a playful TikTok subculture that builds an imaginary world out of memes and unlikely pop idols.\n\ndrama queen arrived on New Year's Day 2027 through Poose Entertainment, less than three months after a seven-track release called Hot Mess. It packs 11 tracks into about 29 minutes, opening with a short intro and rarely letting a song pass the three-minute mark. The titles jump between English, Turkish and a dash of German, from Get a Life and Patlak to Ich lick my dich, and the album carries an explicit label. It is filed simply as pop. With nothing written about how it sounds or what it is about, your own ears will have to do the reviewing.",
+      "description_by": "claude",
+      "links": [
+        {
+          "title": "Aleyna Fox's links page",
+          "url": "https://linktr.ee/aleynafox"
+        },
+        {
+          "title": "Aleyna Fox on YouTube",
+          "url": "https://www.youtube.com/@aleynafox"
+        }
+      ],
+      "sources": [
+        "https://api.deezer.com/album/1178484151",
+        "https://api.deezer.com/artist/269646602/albums?limit=50",
+        "https://api.deezer.com/album/1180495711",
+        "https://musicbrainz.org/ws/2/release-group/963b3704-f832-4682-b847-6d4b55293f20?inc=artists+releases+url-rels+tags&fmt=json",
+        "https://www.youtube.com/@aleynafox",
+        "https://songstats.com/artist/ghutsbd6/aleyna-fox",
+        "https://elasticstage.com/aleynafox",
+        "https://linktr.ee/aleynafox",
+        "https://knowyourmeme.com/memes/floptok-floptropica"
       ]
     }
   ]
